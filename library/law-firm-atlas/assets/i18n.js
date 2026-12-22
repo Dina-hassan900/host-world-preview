@@ -90,16 +90,28 @@
       var cv = get(contents[c].getAttribute('data-i18n-content'));
       if (typeof cv === 'string') contents[c].setAttribute('content', cv);
     }
-    /* every attribute the converter marks: alt, placeholder, aria-label, title.
-       A form placeholder left in Arabic on a French page is the same bug as an
-       Arabic heading, only quieter. */
-    [['data-i18n-alt', 'alt'], ['data-i18n-ph', 'placeholder'], ['data-i18n-label', 'aria-label'], ['data-i18n-title', 'title']].forEach(function (pair) {
-      var nodes = document.querySelectorAll('[' + pair[0] + ']');
-      for (var n = 0; n < nodes.length; n += 1) {
-        var value = get(nodes[n].getAttribute(pair[0]));
-        if (typeof value === 'string') nodes[n].setAttribute(pair[1], value);
+    var alts = document.querySelectorAll('[data-i18n-alt]');
+    for (var a = 0; a < alts.length; a += 1) {
+      var av = get(alts[a].getAttribute('data-i18n-alt'));
+      if (typeof av === 'string') alts[a].setAttribute('alt', av);
+    }
+    /* the attributes a visitor reads: a phone mask belongs to the market, and a
+       placeholder left in Egyptian digits on a French page is a wrong number */
+    var ATTRS = [['[data-i18n-ph]', 'data-i18n-ph', 'placeholder'], ['[data-i18n-label]', 'data-i18n-label', 'aria-label'], ['[data-i18n-title]', 'data-i18n-title', 'title']];
+    for (var t = 0; t < ATTRS.length; t += 1) {
+      var group = document.querySelectorAll(ATTRS[t][0]);
+      for (var g = 0; g < group.length; g += 1) {
+        var gv = get(group[g].getAttribute(ATTRS[t][1]));
+        if (typeof gv === 'string') group[g].setAttribute(ATTRS[t][2], gv);
       }
-    });
+    }
+    /* a hidden field the owner receives: the service name in the language the
+       visitor ordered in, not the Arabic one it was built with */
+    var vals = document.querySelectorAll('[data-i18n-value]');
+    for (var v = 0; v < vals.length; v += 1) {
+      var vv = get(vals[v].getAttribute('data-i18n-value'));
+      if (typeof vv === 'string') vals[v].value = vv;
+    }
     var lists = document.querySelectorAll('[data-i18n-list]');
     for (var l = 0; l < lists.length; l += 1) {
       var list = lists[l];

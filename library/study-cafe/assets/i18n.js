@@ -95,6 +95,23 @@
       var av = get(alts[a].getAttribute('data-i18n-alt'));
       if (typeof av === 'string') alts[a].setAttribute('alt', av);
     }
+    /* the attributes a visitor reads: a phone mask belongs to the market, and a
+       placeholder left in Egyptian digits on a French page is a wrong number */
+    var ATTRS = [['[data-i18n-ph]', 'data-i18n-ph', 'placeholder'], ['[data-i18n-label]', 'data-i18n-label', 'aria-label'], ['[data-i18n-title]', 'data-i18n-title', 'title']];
+    for (var t = 0; t < ATTRS.length; t += 1) {
+      var group = document.querySelectorAll(ATTRS[t][0]);
+      for (var g = 0; g < group.length; g += 1) {
+        var gv = get(group[g].getAttribute(ATTRS[t][1]));
+        if (typeof gv === 'string') group[g].setAttribute(ATTRS[t][2], gv);
+      }
+    }
+    /* a hidden field the owner receives: the service name in the language the
+       visitor ordered in, not the Arabic one it was built with */
+    var vals = document.querySelectorAll('[data-i18n-value]');
+    for (var v = 0; v < vals.length; v += 1) {
+      var vv = get(vals[v].getAttribute('data-i18n-value'));
+      if (typeof vv === 'string') vals[v].value = vv;
+    }
     var lists = document.querySelectorAll('[data-i18n-list]');
     for (var l = 0; l < lists.length; l += 1) {
       var list = lists[l];
