@@ -105,6 +105,20 @@
         if (typeof gv === 'string') group[g].setAttribute(ATTRS[t][2], gv);
       }
     }
+    /* The market switcher's own labels are baked into the markup as four market
+       names, so an English page used to offer "مصر" as its first choice. They are
+       painted here in the language on screen; the value stays the market code. */
+    var MARKETS = {
+      EG: { ar: 'مصر', en: 'Egypt', fr: 'Égypte', nl: 'Egypte' },
+      US: { ar: 'الولايات المتحدة', en: 'United States', fr: 'États-Unis', nl: 'Verenigde Staten' },
+      FR: { ar: 'فرنسا', en: 'France', fr: 'France', nl: 'Frankrijk' },
+      NL: { ar: 'هولندا', en: 'Netherlands', fr: 'Pays-Bas', nl: 'Nederland' }
+    };
+    var switches = document.querySelectorAll('select[data-lang-switch] option');
+    for (var m = 0; m < switches.length; m += 1) {
+      var label = MARKETS[String(switches[m].value || '').toUpperCase()];
+      if (label && label[lang]) switches[m].textContent = label[lang];
+    }
     /* a hidden field the owner receives: the service name in the language the
        visitor ordered in, not the Arabic one it was built with */
     var vals = document.querySelectorAll('[data-i18n-value]');
