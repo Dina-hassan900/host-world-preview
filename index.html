@@ -4,6 +4,20 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="theme-color" content="#080A12" />
+    <script>
+      /* the theme before the first paint: a light-mode visitor never sees the
+         dark page flash and then swap under them */
+      try {
+        var hwTheme = localStorage.getItem('hw-theme');
+        /* no explicit choice yet: follow the system, the way the visitor's
+           other apps already look */
+        if (hwTheme !== 'light' && hwTheme !== 'dark') {
+          hwTheme = (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) ? 'light' : 'dark';
+        }
+        document.documentElement.setAttribute('data-theme', hwTheme);
+        document.documentElement.style.colorScheme = hwTheme;
+      } catch (e) {}
+    </script>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <title>HostWorld — استضافة وموقع لعملك</title>
     <meta name="description" content="استضافة وموقع لعملك على الإنترنت بالعربي: باقات واضحة بالجنيه، فحص نطاق، وطلب ودعم من حسابك." />
@@ -25,9 +39,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <script type="module" crossorigin src="/hostworld/assets/index-CgV02d7Y.js"></script>
+    <script type="module" crossorigin src="/hostworld/assets/index-CebCNVTY.js"></script>
     <link rel="modulepreload" crossorigin href="/hostworld/assets/react-vendor-JCNma5AB.js">
-    <link rel="stylesheet" crossorigin href="/hostworld/assets/index-C3IM0sRj.css">
+    <link rel="stylesheet" crossorigin href="/hostworld/assets/index-D6Cp-AeJ.css">
   </head>
   <body>
     <div id="root"></div>
