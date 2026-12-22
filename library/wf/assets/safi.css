@@ -85,3 +85,12 @@ footer a{color:#c2cfdf}
   section{padding:50px 0}
 }
 @media(max-width:860px){.hide-m{display:none}}
+
+/* the burger toggles .open on the nav and no rule answered it, so the menu was a
+   button that did nothing on a phone */
+@media(max-width:860px){
+  nav.open{display:flex;flex-direction:column;width:100%;gap:12px;padding:10px 0 14px}
+  header{flex-wrap:wrap}
+  .burger{order:2}
+  nav.open{order:3}
+}

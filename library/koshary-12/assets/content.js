@@ -4,6 +4,33 @@
    replaces the demo's own details here, in every language, with the buyer's. */
 window.HW_CONTENT = {
  "code": "koshary-12",
+ "marketLang": {
+  "EG": "ar",
+  "SA": "ar",
+  "AE": "ar",
+  "KW": "ar",
+  "QA": "ar",
+  "BH": "ar",
+  "OM": "ar",
+  "JO": "ar",
+  "LB": "ar",
+  "IQ": "ar",
+  "PS": "ar",
+  "LY": "ar",
+  "TN": "ar",
+  "DZ": "ar",
+  "MA": "ar",
+  "YE": "ar",
+  "SD": "ar",
+  "MR": "ar",
+  "SO": "ar",
+  "DJ": "ar",
+  "KM": "ar",
+  "US": "en",
+  "EN": "en",
+  "FR": "fr",
+  "NL": "nl"
+ },
  "copy": {
   "ar": {
    "market": {
@@ -109,6 +136,42 @@ window.HW_CONTENT = {
       "لو الطلب لجروب، اكتب العدد في الرسالة وإحنا بنحسبلك السعر."
      ],
      "price": "الطبق بيبدأ من ٤٥ ج.م"
+    },
+    "gallery": {
+     "eyebrow": "من المطبخ",
+     "title": "شغل النهاردة",
+     "images": [
+      {
+       "src": "band-1.jpg",
+       "alt": "بصل مقلي على طبق كشري"
+      },
+      {
+       "src": "band-2.jpg",
+       "alt": "طبق أرز بالعدس"
+      },
+      {
+       "src": "band-3.jpg",
+       "alt": "عيش بلدي على الطبق"
+      }
+     ]
+    },
+    "faq": {
+     "eyebrow": "أسئلة",
+     "title": "اللي بيتسأل كتير",
+     "items": [
+      {
+       "q": "الصوص حار؟",
+       "a": "بيتبعت في علبة منفصلة، تحطه بالكمية اللي تحبها."
+      },
+      {
+       "q": "بتوصلوا لحد فين؟",
+       "a": "داخل المنطقة اللي حوالين المطبخ، والحد الأدنى بيختلف حسب المسافة."
+      },
+      {
+       "q": "فيه طلبات جروبات؟",
+       "a": "من عشرة أطباق وطالعة، بنجهزها في صناديق منفصلة."
+      }
+     ]
     }
    },
    "menu": {
@@ -159,6 +222,144 @@ window.HW_CONTENT = {
       "أوردرات المكاتب والمناسبات بنجهزها في صناديق منفصلة وبنتفق على الوقت قبلها بيوم.",
       "الطلب من عشرة أطباق وطالع، والتوصيل بيتحدد حسب المنطقة."
      ]
+    },
+    "categories": {
+     "eyebrow": "المنيو",
+     "title": "كل حاجة بنعملها",
+     "categories": [
+      {
+       "id": "koshary",
+       "title": "الكشري",
+       "items": [
+        {
+         "name": "كشري وسط",
+         "sub": "أرز ومكرونة وعدس",
+         "price": "٤٥ ج.م"
+        },
+        {
+         "name": "كشري كبير",
+         "sub": "كمية أكبر",
+         "price": "٦٠ ج.م"
+        },
+        {
+         "name": "كشري باللحمة",
+         "sub": "مع لحم مسلوق",
+         "price": "١٢٠ ج.م"
+        }
+       ]
+      },
+      {
+       "id": "sides",
+       "title": "على الجانب",
+       "items": [
+        {
+         "name": "طبق عدس",
+         "sub": "عدس بجبة",
+         "price": "٢٥ ج.م"
+        },
+        {
+         "name": "حمص بالليمون",
+         "sub": "طبق صغير",
+         "price": "٢٠ ج.م"
+        },
+        {
+         "name": "بصل مقلي",
+         "sub": "زيادة",
+         "price": "١٠ ج.م"
+        }
+       ]
+      },
+      {
+       "id": "drinks",
+       "title": "المشروبات",
+       "items": [
+        {
+         "name": "شاي",
+         "sub": "كوباية",
+         "price": "١٠ ج.م"
+        },
+        {
+         "name": "عصير ليمون",
+         "sub": "طازة",
+         "price": "٢٠ ج.م"
+        }
+       ]
+      }
+     ]
+    },
+    "tabs": {
+     "eyebrow": "المنيو",
+     "title": "اقسم اللي بتدور عليه",
+     "items": [
+      {
+       "title": "كشري",
+       "items": [
+        {
+         "name": "كشري وسط",
+         "sub": "أرز ومكرونة وعدس",
+         "price": "٤٥ ج.م"
+        },
+        {
+         "name": "كشري كبير",
+         "sub": "كمية أكبر",
+         "price": "٦٠ ج.م"
+        }
+       ]
+      },
+      {
+       "title": "على الجانب",
+       "items": [
+        {
+         "name": "طبق عدس",
+         "sub": "عدس بجبة",
+         "price": "٢٥ ج.م"
+        },
+        {
+         "name": "حمص بالليمون",
+         "sub": "طبق صغير",
+         "price": "٢٠ ج.م"
+        }
+       ]
+      },
+      {
+       "title": "مشروبات",
+       "items": [
+        {
+         "name": "شاي",
+         "sub": "كوباية",
+         "price": "١٠ ج.م"
+        }
+       ]
+      }
+     ]
+    },
+    "compare": {
+     "eyebrow": "من المطبخ",
+     "title": "إيه اللي بيميز طبقنا",
+     "colA": "الحاجة",
+     "colB": "عندنا",
+     "items": [
+      {
+       "label": "العدس",
+       "value": "عدس مصري بيتسلق كل يوم الصبح، مش بيتسخن من إمبارح"
+      },
+      {
+       "label": "الصلصة",
+       "value": "طماطم وخل وثوم، على نار هادية ساعتين"
+      },
+      {
+       "label": "البصل",
+       "value": "بيتقلي وقت الطلب عشان يوصلك مقرمش"
+      },
+      {
+       "label": "الكمية",
+       "value": "طبق يكفي شخص، والكبير يكفي اتنين"
+      },
+      {
+       "label": "الانتظار",
+       "value": "عشر دقايق من الطلب لحد الشنطة"
+      }
+     ]
     }
    },
    "about": {
@@ -187,6 +388,48 @@ window.HW_CONTENT = {
       {
        "h": "سعر ثابت",
        "p": "السعر المكتوب على المنيو هو اللي بتدفعه، مفيش زيادة على التوصيل داخل المنطقة."
+      }
+     ]
+    },
+    "team": {
+     "eyebrow": "اللي في المطبخ",
+     "title": "الناس اللي بتعمل الأكل",
+     "people": [
+      {
+       "name": "أحمد",
+       "role": "صاحب المطعم",
+       "bio": "بيشتري الخضار بنفسه كل يوم قبل ما المطبخ يفتح."
+      },
+      {
+       "name": "منى",
+       "role": "الشيف",
+       "bio": "مسؤولة عن الصوص والحلات، وبتشتغل في المطبخ من عشر سنين."
+      },
+      {
+       "name": "سيد",
+       "role": "التوصيل",
+       "bio": "بيعرف شوارع المنطقة كلها، وبيوصل الأوردر سخن."
+      }
+     ]
+    },
+    "timeline": {
+     "eyebrow": "الحكاية",
+     "title": "من أول حلة لحد النهاردة",
+     "items": [
+      {
+       "when": "٢٠١٩",
+       "h": "حلة واحدة",
+       "p": "بدأنا بحلة كشري وطربيزة، والطلب كان بيتبعت بالتليفون."
+      },
+      {
+       "when": "٢٠٢١",
+       "h": "المطبخ الأول",
+       "p": "أول مطبخ كامل، وأول مرة الصوص يتعمل بكميات."
+      },
+      {
+       "when": "٢٠٢٤",
+       "h": "فرع التوصيل",
+       "p": "مطبخ تاني للطلبات والتوصيل، عشان الأوردر يوصل سخن."
       }
      ]
     }
@@ -248,6 +491,57 @@ window.HW_CONTENT = {
      "hint": "ده مثال حي للقالب. الفورم بيبعت لصاحب المطعم بعد ما يتنشر.",
      "done": "وصلنا طلبك، وهنكلمك نأكد الوقت.",
      "error": "حصلت مشكلة في الإرسال، جرّب تاني أو كلمنا."
+    },
+    "hours": {
+     "eyebrow": "المواعيد",
+     "title": "بنفتح امتى",
+     "items": [
+      {
+       "day": "السبت – الخميس",
+       "time": "١٠ الصبح – ٢ الفجر"
+      },
+      {
+       "day": "الجمعة",
+       "time": "١٢ الضهر – ٢ الفجر"
+      }
+     ],
+     "note": "آخر أوردر نص ساعة قبل القفل."
+    },
+    "booking": {
+     "eyebrow": "حجز وقت",
+     "title": "اختار وقت الاستلام",
+     "lead": "اختار الوقت اللي يناسبك، وإحنا بنأكد بالتليفون. الاختيار هنا طلب مش حجز مؤكد.",
+     "slots": [
+      "١٢ الضهر",
+      "١ العصر",
+      "٢ العصر",
+      "٤ العصر",
+      "٦ المغرب",
+      "٨ بالليل"
+     ],
+     "none": "لسه مختارتش وقت.",
+     "chosen": "طلبت {slot} — هنأكد بالتليفون.",
+     "note": "الحجز بيتأكد بالتليفون، ومفيش دفع أونلاين."
+    },
+    "calc": {
+     "eyebrow": "احسب",
+     "title": "كام طبق تحتاج",
+     "inputs": [
+      {
+       "label": "عدد الضيوف",
+       "default": "10"
+      },
+      {
+       "label": "أطباق للفرد",
+       "default": "1"
+      }
+     ],
+     "rate": "45",
+     "unit": "ج.م",
+     "currency": "ج.م",
+     "formula": "times",
+     "note": "السعر للطبق الواحد (٤٥ ج.م) ومش شامل التوصيل.",
+     "excludes": "السعر ده للأكل بس. التوصيل بيتحسب حسب المنطقة، والإضافات زي الكشري باللحمة بتتضاف لوحدها."
     }
    },
    "brand": "كشري الدقي",
@@ -363,6 +657,42 @@ window.HW_CONTENT = {
       "Ordering for an office? Say how many bowls in the message and we will price it."
      ],
      "price": "Bowls start at $9"
+    },
+    "gallery": {
+     "eyebrow": "From the kitchen",
+     "title": "Today's cooking",
+     "images": [
+      {
+       "src": "band-1.jpg",
+       "alt": "Fried onions on a bowl of koshary"
+      },
+      {
+       "src": "band-2.jpg",
+       "alt": "A rice and lentil dish"
+      },
+      {
+       "src": "band-3.jpg",
+       "alt": "Flatbread on a plate"
+      }
+     ]
+    },
+    "faq": {
+     "eyebrow": "Questions",
+     "title": "What people ask",
+     "items": [
+      {
+       "q": "Is the sauce hot?",
+       "a": "It comes in its own container, so you add as much as you like."
+      },
+      {
+       "q": "How far do you deliver?",
+       "a": "The neighbourhood around the kitchen, with a minimum that depends on distance."
+      },
+      {
+       "q": "Do you take group orders?",
+       "a": "From ten bowls, packed in separate boxes."
+      }
+     ]
     }
    },
    "menu": {
@@ -413,6 +743,144 @@ window.HW_CONTENT = {
       "Office and event orders are packed in separate boxes, and we agree the time a day ahead.",
       "Group orders start at ten bowls, and delivery depends on the neighbourhood."
      ]
+    },
+    "categories": {
+     "eyebrow": "The menu",
+     "title": "Everything we make",
+     "categories": [
+      {
+       "id": "koshary",
+       "title": "Koshary",
+       "items": [
+        {
+         "name": "Small koshary",
+         "sub": "Rice, pasta, lentils",
+         "price": "$9"
+        },
+        {
+         "name": "Large koshary",
+         "sub": "A bigger bowl",
+         "price": "$12"
+        },
+        {
+         "name": "Koshary with lamb",
+         "sub": "With braised lamb",
+         "price": "$18"
+        }
+       ]
+      },
+      {
+       "id": "sides",
+       "title": "On the side",
+       "items": [
+        {
+         "name": "Lentils",
+         "sub": "A bowl",
+         "price": "$5"
+        },
+        {
+         "name": "Chickpeas with lemon",
+         "sub": "Small plate",
+         "price": "$4"
+        },
+        {
+         "name": "Extra fried onions",
+         "sub": "A side",
+         "price": "$2"
+        }
+       ]
+      },
+      {
+       "id": "drinks",
+       "title": "Drinks",
+       "items": [
+        {
+         "name": "Tea",
+         "sub": "A glass",
+         "price": "$3"
+        },
+        {
+         "name": "Lemonade",
+         "sub": "Fresh",
+         "price": "$4"
+        }
+       ]
+      }
+     ]
+    },
+    "tabs": {
+     "eyebrow": "The menu",
+     "title": "Pick what you are after",
+     "items": [
+      {
+       "title": "Koshary",
+       "items": [
+        {
+         "name": "Small koshary",
+         "sub": "Rice, pasta, lentils",
+         "price": "$9"
+        },
+        {
+         "name": "Large koshary",
+         "sub": "A bigger bowl",
+         "price": "$12"
+        }
+       ]
+      },
+      {
+       "title": "On the side",
+       "items": [
+        {
+         "name": "Lentils",
+         "sub": "A bowl",
+         "price": "$5"
+        },
+        {
+         "name": "Chickpeas with lemon",
+         "sub": "Small plate",
+         "price": "$4"
+        }
+       ]
+      },
+      {
+       "title": "Drinks",
+       "items": [
+        {
+         "name": "Tea",
+         "sub": "A glass",
+         "price": "$3"
+        }
+       ]
+      }
+     ]
+    },
+    "compare": {
+     "eyebrow": "From the kitchen",
+     "title": "What makes the bowl different",
+     "colA": "The part",
+     "colB": "How we do it",
+     "items": [
+      {
+       "label": "Lentils",
+       "value": "Egyptian brown lentils, cooked each morning, never reheated from yesterday"
+      },
+      {
+       "label": "Sauce",
+       "value": "Tomato, vinegar and garlic, two hours on a low flame"
+      },
+      {
+       "label": "Onions",
+       "value": "Fried to order, so they reach you crisp"
+      },
+      {
+       "label": "Portion",
+       "value": "One bowl feeds one person, the large one feeds two"
+      },
+      {
+       "label": "Waiting",
+       "value": "Ten minutes from order to bag"
+      }
+     ]
     }
    },
    "about": {
@@ -441,6 +909,48 @@ window.HW_CONTENT = {
       {
        "h": "The price is the price",
        "p": "What the menu says is what you pay, with no delivery surcharge inside the neighbourhood."
+      }
+     ]
+    },
+    "team": {
+     "eyebrow": "In the kitchen",
+     "title": "The people who cook it",
+     "people": [
+      {
+       "name": "Ahmed",
+       "role": "Owner",
+       "bio": "Buys the vegetables himself every morning before the kitchen opens."
+      },
+      {
+       "name": "Mona",
+       "role": "Cook",
+       "bio": "Runs the sauce and the pots, and has worked this kitchen for ten years."
+      },
+      {
+       "name": "Sayed",
+       "role": "Delivery",
+       "bio": "Knows every street in the neighbourhood and arrives with it hot."
+      }
+     ]
+    },
+    "timeline": {
+     "eyebrow": "The story",
+     "title": "From one pot to today",
+     "items": [
+      {
+       "when": "2019",
+       "h": "One pot",
+       "p": "We started with a pot of koshary and a table, taking orders by phone."
+      },
+      {
+       "when": "2021",
+       "h": "The first kitchen",
+       "p": "A full kitchen, and the first time the sauce was made in batches."
+      },
+      {
+       "when": "2024",
+       "h": "The delivery kitchen",
+       "p": "A second kitchen for orders and delivery, so the food arrives hot."
       }
      ]
     }
@@ -502,6 +1012,57 @@ window.HW_CONTENT = {
      "hint": "This is a live example of the template. The form reaches the owner once the site is published.",
      "done": "We have your order and will call you to confirm the time.",
      "error": "That did not send. Please try again or call us."
+    },
+    "hours": {
+     "eyebrow": "Hours",
+     "title": "When we are open",
+     "items": [
+      {
+       "day": "Sun – Thu",
+       "time": "10am – 2am"
+      },
+      {
+       "day": "Fri – Sat",
+       "time": "12pm – 2am"
+      }
+     ],
+     "note": "Last order half an hour before closing."
+    },
+    "booking": {
+     "eyebrow": "Pick a time",
+     "title": "Choose a pickup time",
+     "lead": "Pick a time that suits you and we will confirm by phone. Choosing here is a request, not a confirmed booking.",
+     "slots": [
+      "12pm",
+      "1pm",
+      "2pm",
+      "4pm",
+      "6pm",
+      "8pm"
+     ],
+     "none": "No time chosen yet.",
+     "chosen": "You asked for {slot} - we will confirm by phone.",
+     "note": "Confirmed by phone. No online payment."
+    },
+    "calc": {
+     "eyebrow": "Work it out",
+     "title": "How many bowls you need",
+     "inputs": [
+      {
+       "label": "Guests",
+       "default": "10"
+      },
+      {
+       "label": "Bowls per guest",
+       "default": "1"
+      }
+     ],
+     "rate": "9",
+     "unit": "USD",
+     "currency": "$",
+     "formula": "times",
+     "note": "At $9 a bowl, delivery not included.",
+     "excludes": "This covers the food only. Delivery is charged by area, and extras such as the meat topping are added separately."
     }
    },
    "brand": "Koshary Bay Ridge",
@@ -617,6 +1178,42 @@ window.HW_CONTENT = {
       "Pour un bureau, indiquez le nombre de bols dans le message et nous vous donnons le prix."
      ],
      "price": "Les bols commencent à 8 €"
+    },
+    "gallery": {
+     "eyebrow": "Depuis la cuisine",
+     "title": "La cuisine du jour",
+     "images": [
+      {
+       "src": "band-1.jpg",
+       "alt": "Oignons frits sur un bol de koshary"
+      },
+      {
+       "src": "band-2.jpg",
+       "alt": "Un plat de riz aux lentilles"
+      },
+      {
+       "src": "band-3.jpg",
+       "alt": "Galette de pain sur une assiette"
+      }
+     ]
+    },
+    "faq": {
+     "eyebrow": "Questions",
+     "title": "Ce que l’on nous demande",
+     "items": [
+      {
+       "q": "La sauce est-elle piquante ?",
+       "a": "Elle arrive dans son propre pot, vous en mettez ce que vous voulez."
+      },
+      {
+       "q": "Jusqu'où livrez-vous ?",
+       "a": "Le quartier autour de la cuisine, avec un minimum selon la distance."
+      },
+      {
+       "q": "Prenez-vous les groupes ?",
+       "a": "À partir de dix bols, en boîtes séparées."
+      }
+     ]
     }
    },
    "menu": {
@@ -667,6 +1264,144 @@ window.HW_CONTENT = {
       "Les commandes de bureau et d'événement partent en boîtes séparées, et l'heure est convenue la veille.",
       "À partir de dix bols, et la livraison dépend du quartier."
      ]
+    },
+    "categories": {
+     "eyebrow": "La carte",
+     "title": "Tout ce qu'on prépare",
+     "categories": [
+      {
+       "id": "koshary",
+       "title": "Koshary",
+       "items": [
+        {
+         "name": "Petit koshary",
+         "sub": "Riz, pâtes, lentilles",
+         "price": "8 €"
+        },
+        {
+         "name": "Grand koshary",
+         "sub": "Plus grand bol",
+         "price": "11 €"
+        },
+        {
+         "name": "Koshary à l'agneau",
+         "sub": "Avec agneau mijoté",
+         "price": "16 €"
+        }
+       ]
+      },
+      {
+       "id": "sides",
+       "title": "À côté",
+       "items": [
+        {
+         "name": "Lentilles",
+         "sub": "Un bol",
+         "price": "4,50 €"
+        },
+        {
+         "name": "Pois chiches au citron",
+         "sub": "Petite assiette",
+         "price": "4 €"
+        },
+        {
+         "name": "Oignons frits en plus",
+         "sub": "Accompagnement",
+         "price": "2 €"
+        }
+       ]
+      },
+      {
+       "id": "drinks",
+       "title": "Boissons",
+       "items": [
+        {
+         "name": "Thé",
+         "sub": "Un verre",
+         "price": "3 €"
+        },
+        {
+         "name": "Citronnade",
+         "sub": "Fraîche",
+         "price": "4 €"
+        }
+       ]
+      }
+     ]
+    },
+    "tabs": {
+     "eyebrow": "La carte",
+     "title": "Choisissez ce qui vous intéresse",
+     "items": [
+      {
+       "title": "Koshary",
+       "items": [
+        {
+         "name": "Petit koshary",
+         "sub": "Riz, pâtes, lentilles",
+         "price": "8 €"
+        },
+        {
+         "name": "Grand koshary",
+         "sub": "Plus grand bol",
+         "price": "11 €"
+        }
+       ]
+      },
+      {
+       "title": "À côté",
+       "items": [
+        {
+         "name": "Lentilles",
+         "sub": "Un bol",
+         "price": "4,50 €"
+        },
+        {
+         "name": "Pois chiches au citron",
+         "sub": "Petite assiette",
+         "price": "4 €"
+        }
+       ]
+      },
+      {
+       "title": "Boissons",
+       "items": [
+        {
+         "name": "Thé",
+         "sub": "Un verre",
+         "price": "3 €"
+        }
+       ]
+      }
+     ]
+    },
+    "compare": {
+     "eyebrow": "Depuis la cuisine",
+     "title": "Ce qui change dans le bol",
+     "colA": "L'élément",
+     "colB": "Chez nous",
+     "items": [
+      {
+       "label": "Lentilles",
+       "value": "Lentilles brunes d'Égypte, cuites chaque matin, jamais réchauffées de la veille"
+      },
+      {
+       "label": "Sauce",
+       "value": "Tomate, vinaigre et ail, deux heures à feu doux"
+      },
+      {
+       "label": "Oignons",
+       "value": "Frits à la commande, pour arriver croustillants"
+      },
+      {
+       "label": "Portion",
+       "value": "Un bol pour une personne, le grand pour deux"
+      },
+      {
+       "label": "Attente",
+       "value": "Dix minutes entre la commande et le sac"
+      }
+     ]
     }
    },
    "about": {
@@ -695,6 +1430,48 @@ window.HW_CONTENT = {
       {
        "h": "Le prix affiché est le prix",
        "p": "Ce que dit la carte est ce que vous payez, sans supplément de livraison dans le quartier."
+      }
+     ]
+    },
+    "team": {
+     "eyebrow": "En cuisine",
+     "title": "Les personnes qui cuisinent",
+     "people": [
+      {
+       "name": "Ahmed",
+       "role": "Patron",
+       "bio": "Achète les légumes lui-même chaque matin avant l’ouverture."
+      },
+      {
+       "name": "Mona",
+       "role": "Cuisinière",
+       "bio": "Tient la sauce et les marmites depuis dix ans."
+      },
+      {
+       "name": "Sayed",
+       "role": "Livraison",
+       "bio": "Connaît toutes les rues du quartier et arrive avec le plat chaud."
+      }
+     ]
+    },
+    "timeline": {
+     "eyebrow": "L’histoire",
+     "title": "D’une marmite à aujourd’hui",
+     "items": [
+      {
+       "when": "2019",
+       "h": "Une marmite",
+       "p": "Nous avons commencé avec une marmite de koshary et une table, les commandes par téléphone."
+      },
+      {
+       "when": "2021",
+       "h": "La première cuisine",
+       "p": "Une vraie cuisine, et la sauce préparée en quantité pour la première fois."
+      },
+      {
+       "when": "2024",
+       "h": "La cuisine de livraison",
+       "p": "Une seconde cuisine pour les commandes et la livraison, pour que tout arrive chaud."
       }
      ]
     }
@@ -756,6 +1533,57 @@ window.HW_CONTENT = {
      "hint": "Ceci est un exemple vivant du modèle. Le formulaire arrive au restaurant une fois le site publié.",
      "done": "Nous avons votre commande et nous vous rappelons pour confirmer l'heure.",
      "error": "L'envoi a échoué. Réessayez ou appelez-nous."
+    },
+    "hours": {
+     "eyebrow": "Horaires",
+     "title": "Quand nous sommes ouverts",
+     "items": [
+      {
+       "day": "Mardi – jeudi",
+       "time": "11h – 23h"
+      },
+      {
+       "day": "Vendredi – dimanche",
+       "time": "12h – minuit"
+      }
+     ],
+     "note": "Dernière commande une demi-heure avant la fermeture."
+    },
+    "booking": {
+     "eyebrow": "Choisir un créneau",
+     "title": "Choisissez un créneau de retrait",
+     "lead": "Choisissez un créneau qui vous convient, nous confirmons par téléphone. Ce choix est une demande, pas une réservation confirmée.",
+     "slots": [
+      "12h",
+      "13h",
+      "14h",
+      "16h",
+      "18h",
+      "20h"
+     ],
+     "none": "Aucun créneau choisi.",
+     "chosen": "Vous avez demandé {slot} - nous confirmons par téléphone.",
+     "note": "Confirmé par téléphone. Pas de paiement en ligne."
+    },
+    "calc": {
+     "eyebrow": "Calculer",
+     "title": "Combien de bols il vous faut",
+     "inputs": [
+      {
+       "label": "Invités",
+       "default": "10"
+      },
+      {
+       "label": "Bols par invité",
+       "default": "1"
+      }
+     ],
+     "rate": "8",
+     "unit": "EUR",
+     "currency": "€",
+     "formula": "times",
+     "note": "À 8 € le bol, livraison non comprise.",
+     "excludes": "Ce prix couvre seulement la nourriture. La livraison est facturée selon le quartier, et les suppléments comme la viande s'ajoutent à part."
     }
    },
    "brand": "Koshary Bastille",
@@ -871,6 +1699,42 @@ window.HW_CONTENT = {
       "Voor een kantoor: zet het aantal kommen in het bericht, dan rekenen we het uit."
      ],
      "price": "Kommen vanaf € 7,50"
+    },
+    "gallery": {
+     "eyebrow": "Uit de keuken",
+     "title": "Wat er vandaag gekookt is",
+     "images": [
+      {
+       "src": "band-1.jpg",
+       "alt": "Gebakken uitjes op een kom koshary"
+      },
+      {
+       "src": "band-2.jpg",
+       "alt": "Een rijstgerecht met linzen"
+      },
+      {
+       "src": "band-3.jpg",
+       "alt": "Plat brood op een bord"
+      }
+     ]
+    },
+    "faq": {
+     "eyebrow": "Vragen",
+     "title": "Wat mensen vragen",
+     "items": [
+      {
+       "q": "Is de saus heet?",
+       "a": "Hij komt in een eigen bakje, dus u bepaalt hoeveel u gebruikt."
+      },
+      {
+       "q": "Hoe ver bezorgen jullie?",
+       "a": "De wijk rond de keuken, met een minimum dat van de afstand afhangt."
+      },
+      {
+       "q": "Nemen jullie groepen aan?",
+       "a": "Vanaf tien kommen, in aparte dozen."
+      }
+     ]
     }
    },
    "menu": {
@@ -921,6 +1785,144 @@ window.HW_CONTENT = {
       "Bestellingen voor kantoren en feesten gaan in aparte dozen, en de tijd spreken we een dag van tevoren af.",
       "Vanaf tien kommen, en bezorging hangt af van de wijk."
      ]
+    },
+    "categories": {
+     "eyebrow": "Het menu",
+     "title": "Alles wat we maken",
+     "categories": [
+      {
+       "id": "koshary",
+       "title": "Koshary",
+       "items": [
+        {
+         "name": "Kleine koshary",
+         "sub": "Rijst, pasta, linzen",
+         "price": "€ 7,50"
+        },
+        {
+         "name": "Grote koshary",
+         "sub": "Grotere kom",
+         "price": "€ 10"
+        },
+        {
+         "name": "Koshary met lam",
+         "sub": "Met gestoofd lamsvlees",
+         "price": "€ 15"
+        }
+       ]
+      },
+      {
+       "id": "sides",
+       "title": "Erbij",
+       "items": [
+        {
+         "name": "Linzen",
+         "sub": "Een kom",
+         "price": "€ 4"
+        },
+        {
+         "name": "Kikkererwten met citroen",
+         "sub": "Klein bord",
+         "price": "€ 3,50"
+        },
+        {
+         "name": "Extra gebakken ui",
+         "sub": "Bijgerecht",
+         "price": "€ 2"
+        }
+       ]
+      },
+      {
+       "id": "drinks",
+       "title": "Drankjes",
+       "items": [
+        {
+         "name": "Thee",
+         "sub": "Een glas",
+         "price": "€ 2,50"
+        },
+        {
+         "name": "Limonade",
+         "sub": "Vers",
+         "price": "€ 3,50"
+        }
+       ]
+      }
+     ]
+    },
+    "tabs": {
+     "eyebrow": "De kaart",
+     "title": "Kies waar u naar zoekt",
+     "items": [
+      {
+       "title": "Koshary",
+       "items": [
+        {
+         "name": "Kleine koshary",
+         "sub": "Rijst, pasta, linzen",
+         "price": "€ 7,50"
+        },
+        {
+         "name": "Grote koshary",
+         "sub": "Grotere kom",
+         "price": "€ 10"
+        }
+       ]
+      },
+      {
+       "title": "Erbij",
+       "items": [
+        {
+         "name": "Linzen",
+         "sub": "Een kom",
+         "price": "€ 4"
+        },
+        {
+         "name": "Kikkererwten met citroen",
+         "sub": "Klein bord",
+         "price": "€ 3,50"
+        }
+       ]
+      },
+      {
+       "title": "Drankjes",
+       "items": [
+        {
+         "name": "Thee",
+         "sub": "Een glas",
+         "price": "€ 2,50"
+        }
+       ]
+      }
+     ]
+    },
+    "compare": {
+     "eyebrow": "Uit de keuken",
+     "title": "Wat de kom anders maakt",
+     "colA": "Het onderdeel",
+     "colB": "Bij ons",
+     "items": [
+      {
+       "label": "Linzen",
+       "value": "Egyptische bruine linzen, elke ochtend gekookt, nooit van gisteren opgewarmd"
+      },
+      {
+       "label": "Saus",
+       "value": "Tomaat, azijn en knoflook, twee uur op laag vuur"
+      },
+      {
+       "label": "Uien",
+       "value": "Vers gefrituurd bij de bestelling, zodat ze knapperig aankomen"
+      },
+      {
+       "label": "Portie",
+       "value": "Eén kom voor één persoon, de grote voor twee"
+      },
+      {
+       "label": "Wachttijd",
+       "value": "Tien minuten van bestelling tot tas"
+      }
+     ]
     }
    },
    "about": {
@@ -949,6 +1951,48 @@ window.HW_CONTENT = {
       {
        "h": "De prijs is de prijs",
        "p": "Wat de kaart zegt betaalt u, zonder bezorgtoeslag binnen de wijk."
+      }
+     ]
+    },
+    "team": {
+     "eyebrow": "In de keuken",
+     "title": "De mensen die het maken",
+     "people": [
+      {
+       "name": "Ahmed",
+       "role": "Eigenaar",
+       "bio": "Koopt elke ochtend zelf de groenten voordat de keuken opengaat."
+      },
+      {
+       "name": "Mona",
+       "role": "Kok",
+       "bio": "Doet de saus en de pannen, al tien jaar in deze keuken."
+      },
+      {
+       "name": "Sayed",
+       "role": "Bezorging",
+       "bio": "Kent elke straat in de wijk en komt met het eten heet aan."
+      }
+     ]
+    },
+    "timeline": {
+     "eyebrow": "Het verhaal",
+     "title": "Van één pan tot nu",
+     "items": [
+      {
+       "when": "2019",
+       "h": "Eén pan",
+       "p": "We begonnen met een pan koshary en een tafel, bestellingen per telefoon."
+      },
+      {
+       "when": "2021",
+       "h": "De eerste keuken",
+       "p": "Een volledige keuken, en voor het eerst saus in grotere hoeveelheden."
+      },
+      {
+       "when": "2024",
+       "h": "De bezorgkeuken",
+       "p": "Een tweede keuken voor bestellingen en bezorging, zodat het heet aankomt."
       }
      ]
     }
@@ -1010,6 +2054,57 @@ window.HW_CONTENT = {
      "hint": "Dit is een live voorbeeld van het template. Het formulier komt bij de eigenaar binnen zodra de site online staat.",
      "done": "We hebben uw bestelling en bellen u om de tijd te bevestigen.",
      "error": "Versturen lukte niet. Probeer het opnieuw of bel ons."
+    },
+    "hours": {
+     "eyebrow": "Openingstijden",
+     "title": "Wanneer we open zijn",
+     "items": [
+      {
+       "day": "Di – do",
+       "time": "11.00 – 23.00"
+      },
+      {
+       "day": "Vr – zo",
+       "time": "12.00 – 00.00"
+      }
+     ],
+     "note": "Laatste bestelling een half uur voor sluiting."
+    },
+    "booking": {
+     "eyebrow": "Kies een tijd",
+     "title": "Kies een ophaaltijd",
+     "lead": "Kies een tijd die u schikt, wij bevestigen telefonisch. Kiezen is een aanvraag, geen bevestigde reservering.",
+     "slots": [
+      "12.00",
+      "13.00",
+      "14.00",
+      "16.00",
+      "18.00",
+      "20.00"
+     ],
+     "none": "Nog geen tijd gekozen.",
+     "chosen": "U vroeg {slot} aan - wij bevestigen telefonisch.",
+     "note": "Bevestiging per telefoon. Geen online betaling."
+    },
+    "calc": {
+     "eyebrow": "Reken het uit",
+     "title": "Hoeveel kommen u nodig hebt",
+     "inputs": [
+      {
+       "label": "Gasten",
+       "default": "10"
+      },
+      {
+       "label": "Kommen per gast",
+       "default": "1"
+      }
+     ],
+     "rate": "7.5",
+     "unit": "EUR",
+     "currency": "€",
+     "formula": "times",
+     "note": "€ 7,50 per kom, bezorging niet inbegrepen.",
+     "excludes": "Dit dekt alleen het eten. Bezorging wordt per wijk gerekend, en extra's zoals vlees komen er apart bij."
     }
    },
    "brand": "Koshary Lombok",

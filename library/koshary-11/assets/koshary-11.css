@@ -111,6 +111,91 @@ footer.site{border-top:1px solid var(--line);padding:30px 0;font-size:14px;color
 footer.site a{text-decoration:none;color:var(--soft)}
 .foot-grid{display:grid;gap:18px}
 @media(min-width:780px){.foot-grid{grid-template-columns:1.5fr 1fr 1fr}}
+/* a menu with categories and a bar that sticks while the visitor reads */
+.catbar{position:sticky;top:0;z-index:30;background:var(--bone);border-bottom:1px solid var(--line);padding:10px 0;margin-bottom:6px;display:flex;gap:8px;overflow-x:auto}
+.catbar a{white-space:nowrap;text-decoration:none;font-size:14px;padding:7px 13px;border:1px solid var(--line);border-radius:var(--radius);color:var(--soft)}
+.catbar a:hover,.catbar a.on{color:var(--accent);border-color:var(--accent)}
+.catblock{margin-top:26px}
+.catblock h3{font-family:var(--font-head);font-size:20px;margin:0 0 8px}
+/* a gallery that opens */
+.gal{display:grid;gap:10px;grid-template-columns:repeat(2,1fr)}
+@media(min-width:780px){.gal{grid-template-columns:repeat(3,1fr)}}
+.gal button{padding:0;border:1px solid var(--line);background:var(--card);cursor:zoom-in;border-radius:var(--radius);overflow:hidden}
+.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.lightbox{position:fixed;inset:0;background:rgba(6,10,8,.92);display:none;place-items:center;z-index:80;padding:20px}
+.lightbox.open{display:grid}
+.lightbox img{max-width:min(1100px,94vw);max-height:88vh;object-fit:contain}
+.lightbox button{position:absolute;top:14px;inset-inline-end:16px;background:transparent;border:1px solid rgba(255,255,255,.5);color:#fff;font-size:20px;line-height:1;padding:8px 12px;cursor:pointer;border-radius:var(--radius)}
+/* people */
+.team{display:grid;gap:16px;grid-template-columns:1fr}
+@media(min-width:700px){.team{grid-template-columns:repeat(3,1fr)}}
+.member{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.member img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.member div{padding:14px 16px 18px}
+.member h3{margin:0 0 2px}
+.member .role{font-size:13px;color:var(--accent);margin:0 0 8px}
+/* questions */
+.faq details{border-bottom:1px solid var(--line);padding:14px 0}
+.faq summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:14px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--accent);font-weight:700}
+.faq details[open] summary::after{content:"–"}
+.faq p{margin:10px 0 0;color:var(--soft)}
+/* a process the visitor can follow */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.timeline li{position:relative;padding:0 0 22px 34px;border-inline-start:2px solid var(--line);margin-inline-start:8px}
+.timeline li:last-child{border-inline-start-color:transparent;padding-bottom:0}
+.timeline li::before{content:"";position:absolute;inset-inline-start:-7px;top:2px;width:12px;height:12px;border-radius:50%;background:var(--accent)}
+.timeline h3{margin:0 0 4px}
+.timeline .when{font-size:12.5px;letter-spacing:1px;text-transform:uppercase;color:var(--accent);margin:0 0 4px}
+html[lang="ar"] .timeline .when{letter-spacing:0;text-transform:none}
+/* what customers said, with who said it and when - never invented */
+.quotes{display:grid;gap:16px;grid-template-columns:1fr}
+@media(min-width:760px){.quotes{grid-template-columns:repeat(3,1fr)}}
+.quote{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+.quote p{margin:0 0 12px;font-size:16.5px}
+.quote footer{font-size:13px;color:var(--soft)}
+.quote footer b{color:var(--ink);display:block;font-size:14px}
+/* tabs: the same page, cut by category */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px}
+.tabs button{font:inherit;font-size:14px;padding:8px 14px;border:1px solid var(--line);background:var(--card);color:var(--soft);cursor:pointer;border-radius:var(--radius)}
+.tabs button[aria-selected="true"]{color:var(--accent);border-color:var(--accent)}
+.tabpanel[hidden]{display:none}
+/* a comparison the visitor can read across */
+.compare{width:100%;border-collapse:collapse;font-size:15.5px}
+.compare th,.compare td{text-align:start;padding:12px 10px;border-bottom:1px solid var(--line)}
+.compare thead th{font-family:var(--font-head);font-size:16px}
+.compare tbody th{font-weight:400;color:var(--soft)}
+.compare td{color:var(--ink)}
+/* where we are and when we are open */
+.hours{display:grid;gap:0;max-width:520px}
+.hours div{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+.hours div b{font-weight:400;color:var(--soft)}
+.hours div span{color:var(--ink)}
+/* a booking request: slots the visitor picks, and a plain statement that the
+   owner confirms - it is not a reservation system and it does not pretend */
+.booking{background:var(--sand)}
+.booking .slots{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.booking .slots button{font:inherit;font-size:14.5px;padding:9px 14px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;border-radius:var(--radius)}
+.booking .slots button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:700}
+.booking .slots button:disabled{opacity:.4;cursor:not-allowed}
+.booking .chosen{margin:0 0 12px;font-size:14px;color:var(--soft)}
+/* before and after, on one slider */
+.ba{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:var(--radius);aspect-ratio:16/10;background:var(--card)}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ba .after{clip-path:inset(0 0 0 50%)}
+.ba input[type=range]{position:absolute;inset-inline:0;bottom:8px;width:calc(100% - 24px);margin:0 12px;accent-color:var(--accent)}
+.ba .tag{position:absolute;top:10px;font-size:11.5px;letter-spacing:1px;text-transform:uppercase;background:rgba(10,14,12,.62);color:#fff;padding:3px 8px;border-radius:2px}
+.ba .tag.before{inset-inline-start:10px}
+.ba .tag.after{inset-inline-end:10px}
+html[lang="ar"] .ba .tag{letter-spacing:0;text-transform:none}
+/* a calculator that answers a real question in the visitor's own numbers */
+.calc{display:grid;gap:12px;max-width:560px;background:var(--card);border:1px solid var(--line);padding:20px;border-radius:var(--radius)}
+.calc label{font-size:13px;color:var(--soft);display:block;margin-bottom:5px}
+.calc input{width:100%;padding:11px 12px;border:1px solid var(--line);background:#fff;font:inherit;border-radius:var(--radius)}
+html[data-theme="dark"] .calc input{background:#111614;color:var(--ink)}
+.calc .out{font-family:var(--font-head);font-size:24px;color:var(--accent);margin:4px 0 0}
+.calc .hint{font-size:12.5px;color:var(--soft);margin:0}
 .contact-rows{list-style:none;padding:0;margin:0;display:grid;gap:12px}
 .contact-rows li{display:grid;gap:2px}
 .contact-rows span{font-size:12px;letter-spacing:1px;text-transform:uppercase;color:var(--soft)}

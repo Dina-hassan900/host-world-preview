@@ -5,4 +5,3 @@ document.querySelectorAll('.burger').forEach(function(b){
     b.setAttribute('aria-expanded',open?'true':'false');
   });
 });
-}
