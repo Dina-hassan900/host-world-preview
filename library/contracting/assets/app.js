@@ -1,0 +1,8 @@
+(function(){
+  var b=document.getElementById('burger'), n=document.getElementById('nav');
+  if(b&&n){b.addEventListener('click',function(){
+    var open=n.classList.toggle('open');
+    b.setAttribute('aria-expanded',open?'true':'false');
+    b.textContent=open?'✕':'☰';
+  });}
+})();

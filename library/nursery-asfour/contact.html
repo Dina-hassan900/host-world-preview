@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عصفور — زورنا | حضانة من سنة لـ٤ سنين في القاهرة</title>
+<meta name="description" content="اكتب سن الطفل والأيام اللي محتاجها، وبنكلمك نظبط الزيارة في خلال ٤٨ ساعة.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@400;600;700&family=Public+Sans:wght@400;600;700&family=Tajawal:wght@400;600;700&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/nursery-asfour.css">
+<script>/* set before the first paint: a dark page that flashes white is worse than no toggle */
+try{var t=localStorage.getItem('hostworld-theme')||(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t)}catch(e){document.documentElement.setAttribute('data-theme','light')}</script>
+</head>
+<body data-page="contact" class="card-rule space-regular">
+<header class="site"><div class="wrap"><div class="bar">
+  <a class="brand" href="index.html"><span class="mark">A</span><span><b data-i18n="brand">عصفور</b><small data-i18n="tagline">حضانة من سنة لـ٤ سنين في القاهرة</small></span></a>
+  <label class="sr" for="lang-switch" data-i18n="switch.label">البلد واللغة</label>
+  <button class="theme-toggle" id="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="الوضع الليلي" title="الوضع الليلي"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.4 14.6A8.6 8.6 0 0 1 9.4 3.6a8.6 8.6 0 1 0 11 11z"/></svg></button>
+  <select class="lang" id="lang-switch" data-lang-switch>
+    <option value="EG" selected>مصر</option>
+    <option value="US">United States</option>
+    <option value="FR">France</option>
+    <option value="NL">Nederland</option>
+  </select>
+  <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="القائمة">☰</button>
+  <nav class="main" id="nav">
+    <a href="index.html" data-i18n="nav.home">الرئيسية</a>
+    <a href="services.html" data-i18n="nav.services">اليوم</a>
+    <a href="prices.html" data-i18n="nav.prices">المصروفات</a>
+    <a href="about.html" data-i18n="nav.about">الحضانة</a>
+    <a href="contact.html" class="on" data-i18n="nav.contact">زورنا</a>
+  </nav>
+</div></div></header>
+<main>
+<section><div class="wrap"><p class="eyebrow" data-i18n="contact.eyebrow">زورنا</p><h1 data-i18n="contact.h1">تعالى شوف المكان وإحنا شغالين</h1><p class="lead" data-i18n="contact.lead">اكتب سن الطفل والأيام اللي محتاجها، وبنكلمك نظبط الزيارة في خلال ٤٨ ساعة.</p></div></section>
+<section><div class="wrap"><h2 data-i18n="contact.details.title">الحضانة</h2>
+    <p class="lead" data-i18n="contact.details.lead">الحضانة في الزمالك، وبناخد أطفال من الزمالك والعجوزة والدقي والمهندسين.</p>
+    <ul class="contact-rows"><li><span data-i18n="contact.details.rows.0.label">العنوان</span><b data-i18n="contact.details.rows.0.value">٧ شارع ٢٦ يوليو، الزمالك، القاهرة</b></li><li><span data-i18n="contact.details.rows.1.label">المواعيد</span><b data-i18n="contact.details.rows.1.value">الأحد للخميس، ٧:٣٠ الصبح – ٥ بالليل</b></li><li><span data-i18n="contact.details.rows.2.label">الأعمار</span><b data-i18n="contact.details.rows.2.value">من سنة لـ٤ سنين، تلات فصول</b></li></ul>
+  </div></section>
+<section class="enq" id="enquiry"><div class="wrap">
+    <h2 data-i18n="contact.form.title">طلب زيارة</h2>
+    <p class="lead" data-i18n="contact.form.note">سن الطفل والأيام، وإحنا بنكلمك نظبط الزيارة.</p>
+    <form action="__ENQUIRY_URL__" method="post" data-enquiry>
+      <div><label for="f-name" data-i18n="contact.form.name">الاسم</label><input id="f-name" name="name" autocomplete="name" required></div>
+      <div><label for="f-phone" data-i18n="contact.form.phone">رقم الموبايل</label><input id="f-phone" name="phone" inputmode="tel" required></div>
+      
+      <div><label for="f-date" data-i18n="contact.form.date">اليوم اللي يناسبك</label><input id="f-date" name="wanted_at" type="date"></div>
+      <div><label for="f-msg" data-i18n="contact.form.message">سن الطفل كام؟ محتاج كام يوم في الأسبوع؟ وعنده أي حساسية من أكل؟</label><textarea id="f-msg" name="message"></textarea></div>
+      <div class="hp" aria-hidden="true"><label for="f-web">website</label><input id="f-web" name="website" tabindex="-1" autocomplete="off"></div>
+      <input type="hidden" name="service" value="nursery-asfour">
+      <button type="submit" data-i18n="contact.form.submit">ابعت طلب الزيارة</button>
+      <p class="hint" data-i18n="contact.form.hint">بنرد من الأحد للخميس، ٧:٣٠ لـ٥. الزيارة نص ساعة، وبنفضّل نجيبها في وقت النشاط.</p>
+    </form>
+  </div></section>
+</main>
+<footer class="site"><div class="wrap"><div class="foot-grid">
+  <div><b data-i18n="brand">عصفور</b><p data-i18n="footer.address">٧ شارع ٢٦ يوليو، الزمالك، القاهرة</p><p data-i18n="footer.hours">من الأحد للخميس، ٧:٣٠ الصبح – ٥ بالليل</p></div>
+  <div><b data-i18n="footer.pages">الصفحات</b><p><a href="index.html" data-i18n="nav.home">الرئيسية</a> · <a href="services.html" data-i18n="nav.services">اليوم</a> · <a href="prices.html" data-i18n="nav.prices">المصروفات</a> · <a href="about.html" data-i18n="nav.about">الحضانة</a> · <a href="contact.html" data-i18n="nav.contact">زورنا</a></p></div>
+  <div><b data-i18n="footer.contact">كلّمنا</b><p><span data-call-slot></span></p><p data-i18n="footer.note">الزمالك والعجوزة والدقي والمهندسين</p></div>
+</div></div></footer>
+<script src="assets/content.js"></script>
+<script src="assets/i18n.js"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#080A12" />
+    <link rel="icon" type="image/svg+xml" href="/host-world-preview/favicon.svg" />
+    <title>HostWorld — استضافة وموقع لعملك</title>
+    <meta name="description" content="استضافة وموقع لعملك على الإنترنت بالعربي: باقات واضحة بالجنيه، فحص نطاق، وطلب ودعم من حسابك." />
+    <meta property="og:title" content="HostWorld — استضافة وموقع لعملك" />
+    <meta property="og:description" content="باقات استضافة واضحة بالجنيه، فحص نطاق، وموقع لعملك يتدير من حسابك." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://host-world.vercel.app/" />
+    <script>
+      /* Planet textures start during HTML parse on the homepage only,
+         before the app bundle even arrives. */
+      if (location.pathname === '/' && !(navigator.connection && navigator.connection.saveData)) {
+        for (const [href, pr] of [['/globe/earth-real.webp','high'],['/globe/earth-night.webp','low'],['/globe/clouds-small.webp','low'],['/globe/flare-small.webp','low']]) {
+          const l = document.createElement('link');
+          l.rel = 'preload'; l.as = 'image'; l.href = href; l.fetchPriority = pr;
+          document.head.appendChild(l);
+        }
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <script type="module" crossorigin src="/host-world-preview/assets/index-B9Mtnuq6.js"></script>
+    <link rel="modulepreload" crossorigin href="/host-world-preview/assets/react-vendor-JCNma5AB.js">
+    <link rel="stylesheet" crossorigin href="/host-world-preview/assets/index-oErgKoUF.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <main style="font-family:sans-serif;padding:24px;line-height:1.8">
+        <h1>HOSTWORLD — استضافة ومواقع وتطبيقات لعملك</h1>
+        <p>صِف فكرتك… ونبنيها لك. عاين القوالب الحقيقية واطلب على طول.</p>
+        <nav>
+          <a href="/websites">مواقع جاهزة</a> ·
+          <a href="/ai-websites">مواقع AI</a> ·
+          <a href="/mobile-apps">تطبيقات Android وiOS</a> ·
+          <a href="/ai-apps">تطبيقات AI</a> ·
+          <a href="/studio">صِف فكرتك</a> ·
+          <a href="/wordpress">WordPress مجاني</a>
+        </nav>
+      </main>
+    </noscript>
+  </body>
+</html>

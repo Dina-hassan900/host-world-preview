@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>التوريد: لو وصل ناقص أو متأخر</title>
+<meta name="description" content="مواعيد التسليم، وإيه اللي بيحصل لو الشحنة وصلت ناقصة أو متأخرة، ومين بيدفع الفرق.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --paper:#f5f0e6; --card:#fffdf8; --ink:#26241d; --mute:#6b6555;
+  --olive:#4c5535; --olive2:#333a24; --saffron:#b0721c; --line:#dbd2bf;
+}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:"IBM Plex Sans Arabic","Segoe UI",Tahoma,sans-serif;font-size:16.5px;line-height:1.75}
+h1,h2,h3,h4{font-family:Amiri,"Times New Roman",serif;font-weight:700;line-height:1.35;margin:0}
+p{margin:0 0 14px}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{width:min(1140px,92vw);margin:0 auto}
+.k{display:block;font-family:"IBM Plex Sans Arabic",sans-serif;font-size:12.5px;font-weight:600;
+  letter-spacing:.14em;color:var(--saffron);margin-bottom:10px}
+.k b{font-weight:600;color:var(--mute);letter-spacing:.06em}
+h1{font-size:clamp(30px,4.6vw,50px)}
+h2{font-size:clamp(24px,3.4vw,36px)}
+h3{font-size:clamp(19px,2.2vw,23px)}
+section{padding:clamp(38px,6vw,72px) 0}
+.hair{height:1px;background:var(--line);border:0;margin:0}
+.lead{font-size:clamp(17px,2vw,19.5px);color:#3b382d;max-width:58ch}
+.num{direction:ltr;unicode-bidi:isolate;display:inline-block}
+
+/* top bar */
+.top{background:var(--olive2);color:#e8e2d2;font-size:13.5px}
+.top .wrap{display:flex;justify-content:space-between;gap:14px;padding:9px 0;flex-wrap:wrap}
+.top a{text-decoration:none;color:#fff;border-bottom:1px solid rgba(255,255,255,.35)}
+.top .sep{opacity:.5;margin:0 6px}
+
+/* header */
+header.main{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:40}
+header.main .wrap{display:flex;align-items:center;gap:16px;min-height:74px;flex-wrap:wrap}
+.brand{text-decoration:none;display:flex;flex-direction:column;padding:10px 0}
+.brand b{font-family:Amiri,serif;font-weight:700;font-size:26px;line-height:1.15;white-space:nowrap}
+.brand i{font-style:normal;font-size:12.5px;color:var(--olive);letter-spacing:.03em}
+nav{margin-inline-start:auto;display:flex;gap:4px;flex-wrap:wrap}
+nav a{text-decoration:none;font-size:15px;color:#4a4638;padding:10px 11px;border-bottom:2px solid transparent}
+nav a:hover{border-bottom-color:var(--saffron)}
+nav a[aria-current]{border-bottom-color:var(--olive);color:var(--ink);font-weight:600}
+.cta{background:var(--olive);color:#fff;text-decoration:none;font-size:14.5px;font-weight:600;
+  padding:11px 18px;border:1px solid var(--olive)}
+.cta:hover{background:var(--olive2)}
+.burger{display:none;background:none;border:1px solid var(--line);font-size:20px;padding:4px 11px;cursor:pointer;color:var(--ink)}
+
+/* hero */
+.hero{padding:clamp(26px,4vw,44px) 0 clamp(30px,5vw,54px)}
+.hero .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(22px,4vw,46px);align-items:center}
+.hero h1{margin:6px 0 14px}
+.hero .facts{list-style:none;margin:22px 0 0;padding:0;border-top:1px solid var(--line)}
+.hero .facts li{display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+.hero .facts b{font-weight:600;color:var(--olive2)}
+.frame{position:relative}
+.frame img{width:100%;height:clamp(300px,46vw,470px);object-fit:cover}
+.frame::after{content:"";position:absolute;inset:14px -14px -14px 14px;border:1px solid var(--olive);z-index:-1}
+.frame figcaption{font-size:12.5px;color:var(--mute);margin-top:10px}
+
+/* ledger list */
+.ledger{margin-top:26px;border-top:2px solid var(--olive2)}
+.hrow{border-bottom:1px solid var(--line);padding:18px 0}
+.hrow .name{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:10px}
+.hrow .name h3{margin:0}
+.hrow .name span{font-size:13px;color:var(--mute)}
+.grades{display:grid;grid-template-columns:1fr 1fr;gap:10px 18px}
+.gr{background:var(--card);border:1px solid var(--line);padding:12px 14px}
+.gr .lab{display:flex;justify-content:space-between;gap:10px;font-weight:600;font-size:15px;margin-bottom:4px}
+.gr .lab b{font-family:Amiri,serif;font-size:19px;color:var(--olive2)}
+.gr p{margin:0;font-size:14px;color:#4a4638;line-height:1.6}
+.pill{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.06em;color:var(--olive);
+  border:1px solid var(--olive);padding:1px 8px;margin-inline-start:8px}
+
+/* two column text blocks */
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,44px)}
+.cols3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,3vw,32px)}
+
+/* rules / cases */
+.cases{margin-top:24px;border-top:2px solid var(--olive2)}
+.case{display:grid;grid-template-columns:150px 1fr;gap:clamp(14px,3vw,30px);padding:20px 0;border-bottom:1px solid var(--line)}
+.case .who{font-family:Amiri,serif;font-weight:700;font-size:19px;color:var(--olive2)}
+.case .who em{display:block;font-style:normal;font-family:"IBM Plex Sans Arabic",sans-serif;
+  font-size:12px;font-weight:600;letter-spacing:.08em;color:var(--saffron);margin-bottom:4px}
+.case p{margin:0 0 8px;font-size:15.5px}
+.case p:last-child{margin:0}
+.money{font-weight:600;color:var(--olive2)}
+
+/* plain list */
+.plain{list-style:none;margin:16px 0 0;padding:0}
+.plain li{padding:10px 0 10px 0;border-bottom:1px solid var(--line);font-size:15.5px;display:flex;gap:10px}
+.plain li::before{content:"";flex:0 0 auto;width:9px;height:9px;margin-top:9px;background:var(--saffron)}
+
+/* band */
+.band{background:var(--olive2);color:#efe9da;padding:clamp(34px,5vw,56px) 0}
+.band h2{color:#fff}
+.band .lead{color:#d9d2c0}
+.band .cta{background:var(--saffron);border-color:var(--saffron);color:#1d1b16}
+.band .cta:hover{background:#965e12}
+
+/* quote/refuse block */
+.say{border:1px solid var(--line);background:var(--card);padding:clamp(18px,3vw,28px);margin-top:22px}
+.say h3{margin-bottom:10px}
+.say ul{list-style:none;margin:0;padding:0}
+.say li{padding:11px 0;border-bottom:1px dashed var(--line);font-size:15.5px}
+.say li:last-child{border:0}
+.say li b{color:var(--olive2)}
+
+/* cards */
+.card{background:var(--card);border:1px solid var(--line);padding:clamp(16px,2.4vw,24px)}
+.card h3{margin-bottom:8px;font-size:20px}
+.card p{margin:0;font-size:15px;color:#443f33}
+
+/* contact table */
+.info{border-top:2px solid var(--olive2);margin-top:22px}
+.info .r{display:grid;grid-template-columns:150px 1fr;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.info .r b{font-weight:600;color:var(--olive2)}
+.info .r span{font-size:15.5px}
+
+/* footer */
+footer{background:#221f19;color:#cfc8b7;padding:clamp(34px,5vw,54px) 0 0;font-size:14.5px}
+footer .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:clamp(20px,4vw,40px)}
+footer h4{color:#fff;font-size:19px;margin-bottom:10px}
+footer a{color:#e9e3d3;text-decoration:none;border-bottom:1px solid rgba(233,227,211,.3)}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{padding:5px 0}
+footer .fine{border-top:1px solid rgba(255,255,255,.12);margin-top:28px;padding:16px 0;font-size:12.5px;color:#9d968a;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+/* sticky mobile bar */
+.bar{display:none}
+@media(max-width:860px){
+  .bar{display:flex;position:sticky;bottom:0;z-index:50}
+  .bar a{flex:1;text-align:center;padding:15px 8px;font-size:15px;font-weight:600;text-decoration:none}
+  .bar .call{background:var(--olive2);color:#fff}
+  .bar .wa{background:var(--saffron);color:#1d1b16}
+  body{padding-bottom:0}
+}
+@media(max-width:860px){
+  header.main .wrap{min-height:62px;gap:8px}
+  .brand b{font-size:22px}
+  nav{display:none;order:3;width:100%;flex-direction:column;gap:0;margin:0 0 8px}
+  nav.open{display:flex}
+  nav a{padding:11px 4px;border-bottom:1px solid var(--line);font-size:15.5px}
+  .burger{display:block;margin-inline-start:auto}
+  header.main .cta{display:none}
+  .hero .grid{grid-template-columns:1fr;gap:20px}
+  .frame::after{display:none}
+  .frame img{height:250px}
+  .grades{grid-template-columns:1fr}
+  .cols,.cols3{grid-template-columns:1fr}
+  .case{grid-template-columns:1fr;gap:6px}
+  .info .r{grid-template-columns:1fr;gap:2px}
+  footer .fgrid{grid-template-columns:1fr}
+  .top .wrap{font-size:12.5px}
+}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap">
+  <span>مخزن أعشاب بالكيلو، توريد للمحلات والمطاعم</span>
+  <span><span data-call-slot></span><span class="sep">·</span><span>من ٨ الصبح لـ ٥ العصر، السبت للخميس</span></span>
+</div></div>
+<header class="main"><div class="wrap">
+  <a class="brand" href="index.html"><b>دار الحصاد</b><i>توريد أعشاب بالكيلو</i></a>
+  <button class="burger" aria-label="القائمة" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
+  <nav>
+      <a href="index.html">الرئيسية</a>
+      <a href="prices.html">الأسعار</a>
+      <a href="supply.html" aria-current="page">التوريد</a>
+      <a href="grades.html">الدرجات</a>
+      <a href="store.html">المخزن</a>
+  </nav>
+  <span data-wa-slot></span>
+</div></header>
+
+<section style="padding-top:clamp(28px,4vw,46px)"><div class="wrap">
+  <span class="k">٠١ <b>—</b> التوريد</span>
+  <h1>وصل ناقص أو متأخر؟<br>ده مكتوب هنا قبل ما تطلب.</h1>
+  <p class="lead">أي حد بيقول لك «بنوصّل في الوقت» من غير ما يقول لك إيه اللي بيحصل لو ماحصلش،
+  بيقول لك كلام. الصفحة دي فيها الحالات الأربعة اللي بتتكرر، وكل واحدة بتقول مين بيدفع.</p>
+
+  <div class="cases">
+    <div class="case">
+      <div class="who"><em>الحالة الأولى</em>الشحنة ناقصة</div>
+      <div>
+        <p>وصلت ٢ كيلو أقل من المطلوب. الوزن الناقص <span class="money">بيتخصم من الفاتورة بسعر الكيلو</span> نفسه،
+        أو بنكمّل الناقص في يوم التسليم اللي بعده — وانت تختار في نفس اللحظة.</p>
+        <p>مفيش أي رسوم على الناقص، ومفيش «هنحسبها المرة الجاية» من غير ما تتكتب في الفاتورة.</p>
+      </div>
+    </div>
+    <div class="case">
+      <div class="who"><em>الحالة الثانية</em>الشحنة متأخرة</div>
+      <div>
+        <p>اليوم اللي اتفقنا عليه عدّى والشحنة مجاتش. <span class="money">الشحن علينا</span> لو التأخير من ناحيتنا،
+        وبنجهّزها في أقرب يوم تسليم.</p>
+        <p>ولو التأخير خلّى الشحنة مش صالحة للاستخدام (رطوبة، شمس، شوال مفتوح)، <span class="money">بنستلمها ونرجّع تمنها كامل</span>،
+        والشحن علينا في الحالتين.</p>
+      </div>
+    </div>
+    <div class="case">
+      <div class="who"><em>الحالة الثالثة</em>الصنف غلط</div>
+      <div>
+        <p>جالك صنف مكان صنف، أو درجة مكان درجة. بنستبدله <span class="money">في نفس اليوم</span> لو انت جوه المدينة،
+        والشحن علينا. ولو مش محتاج البديل، الفاتورة بتتعدّل والسطر بيتشال.</p>
+      </div>
+    </div>
+    <div class="case">
+      <div class="who"><em>الحالة الرابعة</em>الوزن مختلف</div>
+      <div>
+        <p>وزنت الشحنة ولقيتها مختلفة عن الورقة. <span class="money">الفاتورة بتتكتب على الوزن اللي على الميزان قدامك</span>،
+        مش على الوزن اللي في الرسالة، والفرق بيتحسب بسعر الكيلو.</p>
+        <p>ولو الوزن زاد عن اللي طلبته، مش بتدفع الزيادة إلا لو قلت خدها.</p>
+      </div>
+    </div>
+  </div>
+</div></section>
+<hr class="hair">
+<section><div class="wrap">
+  <div class="cols">
+    <div>
+      <span class="k">٠٢ <b>—</b> مواعيد التسليم</span>
+      <h2>التلات والخميس، جوه المدينة.</h2>
+      <p>التسليم يومين في الأسبوع. الطلب اللي جاي قبل يوم التسليم بيطلع فيه، واللي جاي بعده بيتحجز للي بعده،
+      وبنقول لك ده في نفس الرسالة.</p>
+      <p>لو محتاج ميعاد تاني، بنشوف لو ينفع نجمّع طلبك مع حد في نفس المنطقة. القرار بيعتمد على المسافة والكمية،
+      وبنقول لك قبل ما تطلب.</p>
+      <ul class="plain">
+        <li>الطلب الواحد حد أدنى ٢٥ كيلو.</li>
+        <li>بنوصّل لحد باب المخزن، والتفريغ على العميل.</li>
+        <li>لو المكان مش بيستقبل عربية نقل، بنتفق على أقرب نقطة قبل يوم التسليم.</li>
+      </ul>
+    </div>
+    <div>
+      <figure class="frame" style="margin:0">
+        <img src="assets/img/weigh.jpg" alt="وزن الأعشاب على الميزان" width="1200" height="800">
+        <figcaption>الوزن بيتم قدامك، والفاتورة بتتكتب عليه.</figcaption>
+      </figure>
+    </div>
+  </div>
+</div></section>
+<section><div class="wrap">
+  <span class="k">٠٣ <b>—</b> اللي مش بنعمله</span>
+  <h2>وعود مش بنكتبها.</h2>
+  <div class="cols" style="margin-top:22px">
+    <div class="say" style="margin-top:0">
+      <ul>
+        <li><b>مش بنوعد بميعاد مش في إيدينا.</b> لو الصنف مش موجود، بنقول الكمية المتاحة واليوم اللي بتوصل فيه.</li>
+        <li><b>مش بنخلط قديم بجديد</b> عشان نكمّل وزن الطلب.</li>
+        <li><b>مش بنغيّر السعر بعد ما الطلب يتأكد</b> في الرسالة، حتى لو السوق اتحرك في نفس الأسبوع.</li>
+      </ul>
+    </div>
+    <div class="say" style="margin-top:0">
+      <ul>
+        <li><b>مش بنبيع بالعلبة</b> ولا بالقطعة، الوزن هو الوحدة عندنا.</li>
+        <li><b>مش بنبعت عيّنة بالبريد</b>، بس بنفتح لك الدرجتين على الميزان لو جيت المخزن.</li>
+        <li><b>مش بنشتغل بالعمولة</b>، ولا بناخد حاجة من غير فاتورة.</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+<footer><div class="wrap">
+  <div class="fgrid">
+    <div>
+      <h4>دار الحصاد</h4>
+      <p style="margin:0 0 10px">توريد أعشاب بالكيلو. بنبيع بالكيلو للمحلات والمطاعم ومحلات العطارة، بالوزن على الميزان قدامك.</p>
+      <p style="margin:0"><span data-wa-slot></span><span class="sep"> · </span><span data-call-slot></span></p>
+    </div>
+    <div>
+      <h4>الصفحات</h4>
+      <ul>
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="prices.html">الأسعار</a></li>
+        <li><a href="supply.html">التوريد</a></li>
+        <li><a href="grades.html">الدرجات</a></li>
+        <li><a href="store.html">المخزن</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>المخزن</h4>
+      <ul>
+        <li><span>٧ شارع الجيش</span>، <span>السيدة زينب</span></li>
+        <li>على ناصية شارع الجيش، ورا محطة المترو</li>
+        <li>من ٨ الصبح لـ ٥ العصر، السبت للخميس</li>
+        <li>الحد الأدنى للطلب ٢٥ كيلو</li>
+      </ul>
+    </div>
+  </div>
+  <div class="fine">
+    <span>© <b>دار الحصاد</b>. كل الحقوق محفوظة.</span>
+    <span>الأسعار بالكيلو وبالجنيه المصري، والوزن النهائي على الميزان ساعة التسليم.</span>
+  </div>
+</div></footer>
+<div class="bar">
+  <span data-call-slot></span>
+  <span data-wa-slot></span>
+</div>
+</body>
+</html>

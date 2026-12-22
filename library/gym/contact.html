@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>جيم الدقي — احجز | تمرين بمدرب، مش على الباب</title>
+<meta name="description" content="اكتب اسمك ورقمك والحصة والوقت اللي يناسبك، وإحنا نأكدلك المكان.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700&family=Inter:wght@400;600;700&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/gym.css">
+<script>/* set before the first paint: a dark page that flashes white is worse than no toggle */
+try{var t=localStorage.getItem('hostworld-theme')||(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t)}catch(e){document.documentElement.setAttribute('data-theme','light')}</script>
+</head>
+<body data-page="contact" class="card-border space-regular">
+<header class="site"><div class="wrap"><div class="bar">
+  <a class="brand" href="index.html"><span class="mark" data-i18n="mark">ج</span><span><b data-i18n="brand">جيم الدقي</b><small data-i18n="tagline">تمرين بمدرب، مش على الباب</small></span></a>
+  <label class="sr" for="lang-switch" data-i18n="switch.label">البلد واللغة</label>
+  <button class="theme-toggle" id="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="الوضع الليلي" title="الوضع الليلي"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.4 14.6A8.6 8.6 0 0 1 9.4 3.6a8.6 8.6 0 1 0 11 11z"/></svg></button>
+  <select class="lang" id="lang-switch" data-lang-switch>
+    <option value="EG" selected>مصر</option>
+    <option value="US">United States</option>
+    <option value="FR">France</option>
+    <option value="NL">Nederland</option>
+  </select>
+  <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="القائمة">☰</button>
+  <nav class="main" id="nav">
+    <a href="index.html" data-i18n="nav.home">الرئيسية</a>
+    <a href="classes.html" data-i18n="nav.classes">الحصص</a>
+    <a href="trainers.html" data-i18n="nav.trainers">المدربين</a>
+    <a href="membership.html" data-i18n="nav.membership">الاشتراكات</a>
+    <a href="contact.html" class="on" data-i18n="nav.contact">احجز</a>
+  </nav>
+</div></div></header>
+<main>
+<section><div class="wrap"><p class="eyebrow" data-i18n="contact.eyebrow">احجز</p><h1 data-i18n="contact.h1">احجز حصتك</h1><p class="lead" data-i18n="contact.lead">اكتب اسمك ورقمك والحصة والوقت اللي يناسبك، وإحنا نأكدلك المكان.</p></div></section>
+<section><div class="wrap"><h2 data-i18n="contact.details.title">بيانات الجيم</h2>
+    <p class="lead" data-i18n="contact.details.lead">الحصة بتقفل على ١٢ واحد، فالحجز مطلوب.</p>
+    <ul class="contact-rows"><li><span data-i18n="contact.details.rows.0.label">المواعيد</span><b data-i18n="contact.details.rows.0.value">من ٦ الصبح لـ ١١ بالليل، طول الأسبوع</b></li><li><span data-i18n="contact.details.rows.1.label">العنوان</span><b data-i18n="contact.details.rows.1.value">شارع التحرير، الدقي</b></li><li><span data-i18n="contact.details.rows.2.label">الحجز</span><b data-i18n="contact.details.rows.2.value">بالميعاد من التطبيق أو من الفورم</b></li><li><span data-i18n="contact.details.rows.3.label">تغيير الميعاد</span><b data-i18n="contact.details.rows.3.value">قبلها ٤ ساعات من غير رسوم</b></li></ul>
+  </div></section>
+<section class="enq" id="enquiry"><div class="wrap">
+    <h2 data-i18n="contact.form.title">طلب حصة</h2>
+    <p class="lead" data-i18n="contact.form.note">اكتب اسمك ورقمك والحصة والوقت، وإحنا نكلمك نأكد.</p>
+    <form action="__ENQUIRY_URL__" method="post" data-enquiry>
+      <div><label for="f-name" data-i18n="contact.form.name">الاسم</label><input id="f-name" name="name" autocomplete="name" required></div>
+      <div><label for="f-phone" data-i18n="contact.form.phone">رقم الموبايل</label><input id="f-phone" name="phone" inputmode="tel" required></div>
+      <div><label for="f-email" data-i18n="contact.form.email">الإيميل (اختياري)</label><input id="f-email" name="email" type="email" autocomplete="email"></div>
+      <div><label for="f-msg" data-i18n="contact.form.message">الحصة والوقت اللي عايزه</label><textarea id="f-msg" name="message"></textarea></div>
+      <div class="hp" aria-hidden="true"><label for="f-web">website</label><input id="f-web" name="website" tabindex="-1" autocomplete="off"></div>
+      <input type="hidden" name="service" value="gym">
+      <button type="submit" data-i18n="contact.form.submit">ابعت طلب الحصة</button>
+      <p class="hint" data-i18n="contact.form.hint">ده مثال حي للقالب. الفورم بيبعت لصاحب الجيم بعد ما الموقع يتنشر.</p>
+    </form>
+  </div></section>
+</main>
+<footer class="site"><div class="wrap"><div class="foot-grid">
+  <div><b data-i18n="brand">جيم الدقي</b><p data-i18n="footer.address">شارع التحرير، الدقي</p><p data-i18n="footer.hours">من ٦ الصبح لـ ١١ بالليل، طول الأسبوع</p></div>
+  <div><b data-i18n="footer.pages">الصفحات</b><p><a href="index.html" data-i18n="nav.home">الرئيسية</a> · <a href="classes.html" data-i18n="nav.classes">الحصص</a> · <a href="trainers.html" data-i18n="nav.trainers">المدربين</a> · <a href="membership.html" data-i18n="nav.membership">الاشتراكات</a> · <a href="contact.html" data-i18n="nav.contact">احجز</a></p></div>
+  <div><b data-i18n="footer.contact">تواصل</b><p><span data-call-slot></span></p><p data-i18n="footer.note">الحصة بتبدأ في ميعادها، والمدرب بيعرف اسمك قبل ما تدخل.</p></div>
+</div></div></footer>
+<script src="assets/content.js"></script>
+<script src="assets/i18n.js"></script>
+</body>
+</html>

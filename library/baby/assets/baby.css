@@ -1,0 +1,107 @@
+
+:root{--cream:#fdf9f2;--card:#ffffff;--ink:#22303a;--soft:#6d7b84;--line:#e4ddd2;--sky:#dbe8f0;--blue:#3f6b86;--coral:#e07a5f;--band:#f3ece1}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:'Noto Sans Arabic',system-ui,sans-serif;font-size:16px;line-height:1.9}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+header.site{background:var(--blue);color:#f4f9fc;position:sticky;top:0;z-index:40}
+.bar{display:flex;align-items:center;gap:11px;padding:11px 0}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#f4f9fc}
+.mark{width:26px;height:26px;flex:none;border-radius:50%;background:var(--coral);position:relative}
+.mark::after{content:"";position:absolute;inset:6px;border-radius:50%;background:#fdf9f2}
+.brand b{font-family:'Noto Kufi Arabic',sans-serif;font-weight:700;font-size:16.5px;line-height:1.35;display:block}
+.brand small{display:block;font-size:10.5px;color:#bcd2df;line-height:1.3}
+.burger{margin-inline-start:auto;background:transparent;border:1px solid #5b829a;border-radius:6px;color:#f4f9fc;padding:7px 12px;font-size:17px;line-height:1;cursor:pointer}
+nav.main{display:none;padding-bottom:10px}
+nav.main.open{display:block}
+nav.main a{display:block;padding:10px 2px;border-bottom:1px solid #4b7488;text-decoration:none;font-size:15px;color:#d5e5ee}
+nav.main a.on{color:#fff}
+@media(min-width:900px){
+ .burger{display:none}
+ nav.main{display:flex!important;gap:20px;padding:0;margin-inline-start:auto}
+ nav.main a{border:0;padding:0;font-size:14.5px}
+ nav.main a.on{box-shadow:inset 0 -3px 0 var(--coral);padding-bottom:4px}
+}
+h1{font-family:'Noto Kufi Arabic',sans-serif;font-weight:700;font-size:clamp(26px,6.6vw,44px);line-height:1.45;margin:8px 0 12px;letter-spacing:-.5px}
+h2{font-family:'Noto Kufi Arabic',sans-serif;font-weight:700;font-size:clamp(20px,4.8vw,29px);line-height:1.5;margin:0 0 10px}
+h3{font-family:'Noto Kufi Arabic',sans-serif;font-weight:700;font-size:15.5px;margin:0 0 6px;line-height:1.6}
+.eyebrow{display:inline-block;font-size:11.5px;font-weight:700;color:#fff;background:var(--coral);border-radius:20px;padding:3px 12px;margin:0 0 10px}
+section{padding:26px 0}
+section.dark{background:var(--blue);color:#e6eff5}
+section.dark h2{color:#fff}
+section.band{background:var(--band)}
+.lead{font-size:16.5px;color:#31414c;margin:0 0 16px;max-width:54ch}
+section.dark .lead{color:#c8dbe6}
+.sub{color:var(--soft);margin:0 0 14px;font-size:15px}
+.btnrow{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.btn{display:inline-block;text-decoration:none;font-weight:700;font-size:15px;padding:11px 20px;background:var(--coral);color:#fff;border:1px solid var(--coral);border-radius:24px}
+.btn.line{background:transparent;color:var(--ink);border-color:var(--ink)}
+section.dark .btn.line{color:#fff;border-color:#7ba0b6}
+.hero{padding:22px 0 0}
+.hero-shot{margin:18px 0 0}
+.hero-shot img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:14px}
+@media(min-width:900px){.hero-shot img{aspect-ratio:21/9}}
+figure{margin:0}
+figure img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px}
+figcaption{font-size:12.5px;color:var(--soft);margin-top:7px;line-height:1.7}
+.grid{display:grid;gap:14px}
+@media(min-width:760px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 17px}
+.card p{margin:0;font-size:15px;color:#31414c}
+.card .cap{font-size:12.5px;color:var(--soft);margin-top:10px;border-top:1px dashed var(--line);padding-top:8px}
+.chip{display:inline-block;font-family:'Noto Kufi Arabic',sans-serif;font-size:11.5px;font-weight:700;color:var(--blue);background:var(--sky);border-radius:20px;padding:2px 10px;margin-inline-start:6px;vertical-align:2px;white-space:nowrap}
+.sku{display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding:14px 0;border-top:1px dashed var(--line)}
+.sku:first-of-type{border-top:2px solid var(--ink)}
+.sku .nm{font-weight:700;font-size:16px}
+.sku .nm small{display:block;font-weight:400;font-size:13.5px;color:var(--soft);line-height:1.65}
+.sku .money{font-family:'Noto Kufi Arabic',sans-serif;font-weight:700;font-size:16px;white-space:nowrap;align-self:start}
+.sku .money em{display:block;font-style:normal;font-family:'Noto Sans Arabic',sans-serif;font-weight:400;font-size:12px;color:var(--soft);text-align:end}
+ul.plain{margin:10px 0 0;padding:0;list-style:none;font-size:15.5px;color:#31414c}
+ul.plain li{padding:9px 0;border-top:1px dashed var(--line);padding-inline-start:24px;position:relative}
+ul.plain li::before{content:"";position:absolute;inset-inline-start:4px;top:15px;width:8px;height:8px;border-radius:50%;background:var(--coral);opacity:.65}
+ul.plain li:first-child{border-top:0}
+ul.plain b{font-weight:700}
+section.dark ul.plain li{border-top-color:#4b7488;color:#dbe9f1}
+table{width:100%;border-collapse:collapse;font-size:14.5px;margin:12px 0 0;background:var(--card);border-radius:10px;overflow:hidden}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:start;vertical-align:top}
+th{font-size:12.5px;color:var(--soft);font-weight:700;border-bottom:2px solid var(--blue)}
+td b{font-family:'Noto Kufi Arabic',sans-serif;font-weight:700;font-size:13.5px}
+td.num{font-family:'Noto Kufi Arabic',sans-serif;font-size:13.5px}
+@media(max-width:680px){
+ table,tbody,tr,td{display:block;width:100%}
+ thead{display:none}
+ tr{border-bottom:1px solid var(--line);padding:11px 0}
+ tr:first-child{border-top:2px solid var(--blue)}
+ td{border:0;padding:1px 0}
+ td:first-child{font-weight:700;font-size:16px}
+ td[data-l]::before{content:attr(data-l) ": ";color:var(--soft);font-size:13px}
+}
+.notice{background:var(--card);border:1px solid var(--line);border-inline-start:3px solid var(--coral);border-radius:10px;padding:13px 15px;font-size:15px;margin:0 0 14px;color:#31414c}
+.note{font-size:14.5px;color:var(--ink);font-weight:700;margin:14px 0 0}
+.steps{counter-reset:s;list-style:none;padding:0;margin:12px 0 0}
+.steps li{counter-increment:s;position:relative;padding-inline-start:40px;font-size:15.5px;color:#31414c;padding-bottom:14px}
+.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:1px;width:27px;height:27px;background:var(--sky);color:var(--blue);font-family:'Noto Kufi Arabic',sans-serif;font-weight:700;font-size:13px;display:grid;place-items:center;border-radius:50%}
+.ruler{border-inline-start:2px solid var(--sky);padding-inline-start:14px;margin:14px 0 0}
+.cta{border:2px solid var(--blue);border-radius:16px;padding:22px 20px;background:var(--card)}
+.cta h2{margin-bottom:6px}
+.cta p{color:var(--soft);margin:0 0 6px;font-size:15.5px}
+.addr{font-size:17px;margin:0 0 4px;font-weight:700}
+.landmark{font-size:15px;color:var(--soft);margin:0 0 10px}
+.hours span{display:block;font-size:15.5px}
+.bring{list-style:none;padding:0;margin:10px 0 0}
+.bring li{padding:9px 0;border-top:1px dashed var(--line);font-size:15.5px}
+.bring li:first-child{border-top:0}
+.bring b{font-weight:700}
+.note-small{font-size:13px;color:var(--soft);margin:9px 0 0}
+.wa{font-family:'Noto Kufi Arabic',sans-serif;font-weight:700;font-size:15px;color:var(--blue);border-top:1px dashed var(--line);border-bottom:1px dashed var(--line);padding:9px 0;margin:14px 0 4px;letter-spacing:.4px}
+footer.site{background:var(--ink);color:#a9b6bf;padding:26px 0 18px;font-size:13.5px}
+footer.site .cols{display:grid;gap:16px}
+@media(min-width:760px){footer.site .cols{grid-template-columns:1.5fr 1fr 1fr}}
+footer.site b{font-family:'Noto Kufi Arabic',sans-serif;font-weight:700;font-size:15px;color:#fff;display:block;margin-bottom:4px}
+footer.site a{text-decoration:none;display:block;padding:2px 0;color:#a9b6bf}
+footer.site span{display:block;padding:2px 0}
+footer.site .tel{border-top:1px solid #35454f;margin-top:14px;padding-top:10px;font-size:15px;color:#fff;letter-spacing:.5px}
+footer.site .fine{border-top:1px solid #35454f;margin-top:12px;padding-top:12px;color:#8494a0;font-size:12.5px;line-height:1.9}
+
+.telnum{color:inherit;text-decoration:none;border-bottom:1px solid currentColor}

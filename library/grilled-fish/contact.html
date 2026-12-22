@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-i18n="meta.contact" data-i18n="meta.contact">سمك البحيرة — اطلب | سمك من السوق الصبح</title>
+<meta name="description" content="اكتب اسمك ورقمك، وإحنا نكلمك نأكد الطلب والوقت." data-i18n-content="meta.contact.description">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/grilled-fish.css">
+<script>try{var t=localStorage.getItem("hostworld-theme")||(window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");document.documentElement.setAttribute("data-theme",t)}catch(e){document.documentElement.setAttribute("data-theme","light")}</script>
+</head>
+<body data-page="contact">
+<header class="site">
+  <div class="wrap">
+    <div class="bar">
+      <a class="brand" href="index.html">
+        <span class="mark" data-i18n="mark">س</span>
+        <span><b data-i18n="brand">سمك البحيرة</b><small data-i18n="tagline">سمك من السوق الصبح</small></span>
+      </a>
+      <label class="sr" for="lang-switch" data-i18n="switch.label">البلد واللغة</label>
+      <button class="theme-toggle" id="theme-toggle" type="button" data-theme-toggle aria-pressed="false" data-i18n-label="theme.toDark" data-i18n-title="theme.toDark" aria-label="الوضع الليلي" title="الوضع الليلي"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.4 14.6A8.6 8.6 0 0 1 9.4 3.6a8.6 8.6 0 1 0 11 11z"/></svg></button>
+      <select class="lang" id="lang-switch" data-lang-switch><option value="EG" selected>مصر</option><option value="US">United States</option><option value="FR">France</option><option value="NL">Nederland</option></select>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="القائمة" data-i18n-label="switch.menu">☰</button>
+      <nav class="main" id="nav">
+        <a href="index.html" data-i18n="nav.home">الرئيسية</a>
+        <a href="menu.html" data-i18n="nav.menu">المنيو</a>
+        <a href="about.html" data-i18n="nav.about">عننا</a>
+        <a href="branches.html" data-i18n="nav.branches">الفروع</a>
+        <a href="contact.html" class="on" data-i18n="nav.contact">اطلب</a>
+      </nav>
+    </div>
+  </div>
+</header>
+<main>
+
+<section>
+  <div class="wrap">
+    <p class="eyebrow" data-i18n="contact.details.eyebrow">تواصل</p>
+    <h1 data-i18n="contact.h1">اطلب أو اسأل</h1>
+    <p class="lead" data-i18n="contact.lead">اكتب اسمك ورقمك، وإحنا نكلمك نأكد الطلب والوقت.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="eyebrow"></p>
+    <h2 data-i18n="contact.details.title">بيانات المكان</h2>
+    <div class="grid two">
+      <div class="card"><h3 data-i18n="contact.details.items.0.h">العنوان</h3><p data-i18n="contact.details.items.0.p">شارع النيل، الجيزة</p></div>
+      <div class="card"><h3 data-i18n="contact.details.items.1.h">المواعيد</h3><p data-i18n="contact.details.items.1.p">من ١ الظهر لـ ١٢ بالليل، كل يوم</p></div>
+      <div class="card"><h3 data-i18n="contact.details.items.2.h">المنطقة</h3><p data-i18n="contact.details.items.2.p">الجيزة وفيصل</p></div>
+      <div class="card"><h3 data-i18n="contact.details.items.3.h">الطلب</h3><p data-i18n="contact.details.items.3.p">الطلب أونلاين أو في الفرع، والدفع كاش أو محفظة.</p></div>
+    </div>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <p class="eyebrow"></p>
+    <h2 data-i18n="contact.preorder.title">الطلب المسبق</h2>
+    <p data-i18n="contact.preorder.paragraphs.0">الطلبات الكبيرة والمناسبات بتتطلب قبلها بيوم، وإحنا بنكلمك نأكد التفاصيل.</p>
+    
+  </div>
+</section>
+
+<section class="enq" id="order-form">
+  <div class="wrap">
+    <h2 data-i18n="contact.form.title">اطلب سمك</h2>
+    <p class="lead" data-i18n="contact.form.note">اكتب اسمك ورقمك ونوع السمك والوزن، وإحنا نكلمك نأكد السعر والوقت.</p>
+    <form action="__ENQUIRY_URL__" method="post" data-enquiry>
+      <div>
+        <label for="f-name" data-i18n="contact.form.name">الاسم</label>
+        <input id="f-name" name="name" autocomplete="name" required>
+      </div>
+      <div>
+        <label for="f-phone" data-i18n="contact.form.phone">الموبايل</label>
+        <input id="f-phone" name="phone" inputmode="tel" placeholder="01xxxxxxxxx" required>
+      </div>
+      <div>
+        <label for="f-when" data-i18n="contact.form.when">اليوم</label>
+        <input id="f-when" name="wanted_at" type="date">
+        <span class="hint" data-i18n="contact.form.when_hint">التاريخ بالشكل ده: سنة-شهر-يوم، مثال: ⁦2026-12-20⁩</span>
+      </div>
+      <div>
+        <label for="f-msg" data-i18n="contact.form.message">عايز إيه؟</label>
+        <textarea id="f-msg" name="message"></textarea>
+      </div>
+      <div class="hp" aria-hidden="true">
+        <label for="f-web" data-i18n="contact.form.where">موقعك</label>
+        <input id="f-web" name="website" tabindex="-1" autocomplete="off">
+      </div>
+      <input type="hidden" name="service" value="طلب سمك">
+      <button type="submit" data-i18n="contact.form.submit">ابعت الطلب</button>
+      <p class="hint" data-i18n="contact.form.hint">ده مثال حي في القالب. الفورم بيبعت لصاحب الموقع بعد ما يتنشر على لينك.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <b data-i18n="brand">سمك البحيرة</b>
+        <p data-i18n="contact.details.items.0.p">شارع النيل، الجيزة</p>
+        <p data-i18n="contact.details.items.1.p">من ١ الظهر لـ ١٢ بالليل، كل يوم</p>
+      </div>
+      <div>
+        <b data-i18n="footer.pages">الصفحات</b>
+        <p><a href="index.html" data-i18n="nav.home">الرئيسية</a> · <a href="menu.html" data-i18n="nav.menu">المنيو</a> · <a href="about.html" data-i18n="nav.about">عننا</a> · <a href="branches.html" data-i18n="nav.branches">الفروع</a> · <a href="contact.html" data-i18n="nav.contact">اطلب</a></p>
+      </div>
+      <div>
+        <b data-i18n="contact.details.eyebrow">تواصل</b>
+        <p>010 0000 0000</p>
+        <p data-i18n="contact.details.items.2.p">الجيزة وفيصل</p>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="assets/app.js"></script>
+<script src="assets/content.js"></script>
+<script src="assets/i18n.js"></script>
+</body>
+</html>

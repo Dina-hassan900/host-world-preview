@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>القطعة دي علينا ولا عليك</title>
+<meta name="description" content="القطع الاستهلاكية جوه العقد، والكبيرة على صاحب العمارة بسعرها من غير زيادة، ومين بيطلب وإمتى.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;700&family=Noto+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#14171b;--steel:#262c33;--paper:#f3f1ea;--card:#fbfaf6;--line:#dcd6c8;
+--yellow:#e0b21c;--yellow-d:#b98d0d;--muted:#6d7278}
+*{margin:0;padding:0;box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--paper);color:var(--ink);font-family:'Noto Sans Arabic',system-ui,sans-serif;
+font-size:16px;line-height:1.85;direction:rtl}
+h1,h2,h3,h4{font-family:'Alexandria','Noto Sans Arabic',sans-serif;font-weight:700;line-height:1.3;letter-spacing:-.2px}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+.num{direction:ltr;unicode-bidi:isolate;display:inline-block;font-variant-numeric:tabular-nums}
+a[href*="wa.me"]{direction:ltr;unicode-bidi:isolate}
+/* top */
+.topbar{background:var(--ink);color:#cfcabb;font-size:12.5px;letter-spacing:.2px}
+.topbar .wrap{display:flex;justify-content:space-between;gap:14px;padding:8px 20px;flex-wrap:wrap}
+.topbar b{color:#fff;font-weight:600}
+/* header */
+.hdr{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:30}
+.hdr .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 20px}
+.brand{display:flex;align-items:center;gap:11px}
+.mark{width:40px;height:40px;background:var(--yellow);color:var(--ink);display:grid;place-items:center;
+font-family:'Alexandria',sans-serif;font-weight:700;font-size:21px;flex:0 0 auto}
+.brand b{display:block;font-family:'Alexandria',sans-serif;font-size:19px;line-height:1.2}
+.brand i{display:block;font-style:normal;font-size:11.5px;color:var(--muted);letter-spacing:.3px}
+.nav{display:flex;align-items:center;gap:22px}
+.nav a{font-size:14.5px;color:var(--steel);padding:4px 0;border-bottom:2px solid transparent}
+.nav a.on{border-color:var(--yellow);font-weight:600}
+.hcta{background:var(--ink);color:#fff;font-size:13.5px;padding:9px 16px;display:inline-block}
+.burger{display:none;background:none;border:1px solid var(--line);width:42px;height:38px;cursor:pointer;
+align-items:center;justify-content:center;gap:4px;flex-direction:column}
+.burger i{display:block;width:18px;height:2px;background:var(--ink)}
+@media(max-width:900px){
+ .nav{display:none;position:absolute;top:100%;right:0;left:0;background:var(--paper);
+  border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0;padding:6px 20px 14px}
+ .nav.open{display:flex}
+ .nav a{padding:12px 0;border-bottom:1px solid var(--line);font-size:16px}
+ .nav a.on{border-bottom-color:var(--yellow)}
+ .burger{display:flex}
+ .hcta{display:none}
+}
+/* hero */
+.hero{background:var(--ink);color:#efece3;padding:0 0 0}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center;padding:56px 20px 60px}
+.kick{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;color:var(--yellow);letter-spacing:.6px;margin-bottom:18px}
+.kick:before{content:"";width:9px;height:9px;background:var(--yellow);display:block}
+.hero h1{font-size:clamp(30px,4.4vw,52px);color:#fff;margin-bottom:16px}
+.hero p{color:#c3c0b6;font-size:16.5px;max-width:34em}
+.ticket{background:var(--card);color:var(--ink);border-top:5px solid var(--yellow);padding:22px 22px 18px}
+.ticket h4{font-size:13px;letter-spacing:.4px;color:var(--muted);font-weight:600;margin-bottom:12px}
+.ticket .r{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px dashed var(--line);font-size:14.5px}
+.ticket .r:last-child{border:0}
+.ticket .r span:first-child{color:var(--muted)}
+.ticket .r span:last-child{font-weight:600;text-align:left}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr;gap:28px;padding:36px 20px 44px}}
+/* photo */
+.photo{position:relative}
+.photo img{width:100%;height:clamp(240px,44vw,520px);object-fit:cover}
+.photo figcaption{font-size:12.5px;color:var(--muted);padding:9px 20px 0}
+/* sections */
+section{padding:56px 0}
+section.tight{padding:36px 0}
+h2{font-size:clamp(23px,3vw,34px);margin-bottom:14px}
+.lead{color:#3a3f45;font-size:16.5px;max-width:44em}
+.hr{height:1px;background:var(--line);margin:26px 0}
+/* facts */
+.facts{border-top:1px solid var(--ink)}
+.facts .r{display:grid;grid-template-columns:180px 1fr;gap:18px;padding:13px 0;border-bottom:1px solid var(--line);font-size:15px}
+.facts .r b{color:var(--muted);font-weight:600;font-size:13.5px;padding-top:2px}
+@media(max-width:640px){.facts .r{grid-template-columns:1fr;gap:2px;padding:12px 0}
+ .facts .r b{font-size:12px;letter-spacing:.3px}}
+/* panels */
+.panels{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line)}
+.panels>div{padding:28px 26px}
+.panels .dark{background:var(--ink);color:#e8e5db}
+.panels .dark h3{color:#fff}
+.panels h3{font-size:19px;margin-bottom:10px}
+.panels ul{list-style:none;margin-top:12px}
+.panels li{padding:9px 0;border-bottom:1px solid rgba(0,0,0,.08);font-size:14.5px}
+.panels .dark li{border-color:rgba(255,255,255,.14)}
+@media(max-width:800px){.panels{grid-template-columns:1fr}}
+/* band */
+.band{background:var(--yellow);color:var(--ink);padding:40px 0}
+.band .wrap{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center}
+.band h3{font-size:clamp(20px,2.6vw,27px);max-width:32em}
+.band p{font-size:14.5px;margin-top:8px;max-width:40em}
+.btn{display:inline-block;background:var(--ink);color:#fff;padding:13px 24px;font-size:15px;font-weight:600}
+.btn.ghost{background:none;border:1px solid currentColor;color:inherit}
+@media(max-width:760px){.band .wrap{grid-template-columns:1fr}}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--ink)}
+.steps div{padding:22px 20px 22px 0;border-left:1px solid var(--line)}
+.steps div:last-child{border-left:0}
+.steps h4{font-size:16px;margin:12px 0 6px}
+.steps p{font-size:14px;color:#454a50}
+.sq{width:11px;height:11px;background:var(--yellow);display:block}
+@media(max-width:820px){.steps{grid-template-columns:1fr 1fr}
+ .steps div{border-left:0;border-bottom:1px solid var(--line);padding:18px 0}}
+@media(max-width:520px){.steps{grid-template-columns:1fr}}
+/* rate table */
+.rate{width:100%;border-collapse:collapse;margin-top:8px}
+.rate th{font-size:12.5px;color:var(--muted);font-weight:600;text-align:right;padding:10px 0;border-bottom:1px solid var(--ink)}
+.rate td{padding:16px 0;border-bottom:1px solid var(--line);font-size:15px;vertical-align:top}
+.rate td:last-child{text-align:left;font-weight:700;font-size:16.5px;white-space:nowrap}
+.rate td small{display:block;color:var(--muted);font-size:12.5px;font-weight:400;margin-top:2px}
+.rate th:last-child{text-align:left}
+/* list rows */
+.rows{border-top:1px solid var(--line)}
+.rows .r{display:grid;grid-template-columns:1fr 1fr;gap:24px;padding:18px 0;border-bottom:1px solid var(--line);font-size:15px}
+.rows .r b{font-family:'Alexandria',sans-serif;font-size:15.5px}
+.rows .r span{color:#3d4249}
+@media(max-width:720px){.rows .r{grid-template-columns:1fr;gap:4px}}
+/* void block */
+.void{border:1px solid var(--ink);padding:0;margin-top:10px}
+.void .stripe{height:9px;background:repeating-linear-gradient(135deg,var(--yellow) 0 14px,var(--ink) 14px 28px)}
+.void ol{list-style:none;padding:8px 24px 20px}
+.void li{padding:15px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:22px 1fr;gap:12px;font-size:15px}
+.void li:last-child{border:0}
+.void li:before{content:"";width:9px;height:9px;background:var(--yellow);margin-top:9px;display:block}
+.void li b{display:block;font-family:'Alexandria',sans-serif;margin-bottom:2px}
+/* quote */
+.quote{border-right:4px solid var(--yellow);padding:6px 22px 6px 0;margin:26px 0}
+.quote p{font-family:'Alexandria',sans-serif;font-size:clamp(18px,2.3vw,24px);line-height:1.55}
+.quote small{display:block;color:var(--muted);margin-top:10px;font-size:13.5px}
+/* notes */
+.notes{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:8px}
+.notes div{background:var(--card);border:1px solid var(--line);padding:20px 18px}
+.notes h4{font-size:15.5px;margin-bottom:6px}
+.notes p{font-size:13.8px;color:#454a50}
+@media(max-width:820px){.notes{grid-template-columns:1fr}}
+/* visit table */
+.vt{border-top:1px solid var(--ink);margin-top:6px}
+.vt .r{display:grid;grid-template-columns:170px 1fr;gap:16px;padding:15px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+.vt .r b{color:var(--muted);font-size:13px;font-weight:600;padding-top:3px}
+@media(max-width:640px){.vt .r{grid-template-columns:1fr;gap:2px}}
+/* footer */
+.foot{background:var(--ink);color:#c9c5ba;padding:46px 0 26px;font-size:14px}
+.foot .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:34px}
+.foot h4{color:#fff;font-size:15px;margin-bottom:10px}
+.foot a{color:#c9c5ba}
+.foot .nav2 a{display:block;padding:4px 0}
+.foot .end{margin-top:30px;padding-top:16px;border-top:1px solid rgba(255,255,255,.12);font-size:12.5px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.foot .brand b{color:#fff}
+.foot .brand i{color:#9a968c}
+@media(max-width:820px){.foot .cols{grid-template-columns:1fr;gap:24px}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap"><span><span>صيانة مصاعد بعقد شهري</span> · <span>٢٣ شارع شمبليون</span>، <span>الأزبكية</span></span><span><b>المواعيد</b> <span>من ٩ الصبح لـ ٦ بالليل، السبت للخميس</span> · <b>تليفون</b> <span data-call-slot></span></span></div></div>
+<header class="hdr"><div class="wrap">
+  <a class="brand" href="index.html"><span class="mark">ع</span><span><b>مصاعد عبد العال</b><i>صيانة مصاعد بعقد شهري</i></span></a>
+  <nav class="nav" id="nav">
+      <a href="index.html">الرئيسية</a>
+      <a href="contract.html">العقد</a>
+      <a href="parts.html" class="on">قطع الغيار</a>
+      <a href="terms.html">الالتزام والبلاغات</a>
+      <a href="visit.html">الزيارة</a>
+  </nav>
+  <span data-wa-slot></span>
+  <button class="burger" id="bg" aria-label="القائمة"><i></i><i></i><i></i></button>
+</div></header>
+
+<main>
+<section class="tight"><div class="wrap">
+  <span class="kick">قطع الغيار</span>
+  <h1 style="font-size:clamp(26px,3.6vw,42px);margin-bottom:12px">القطعة دي علينا ولا عليك؟</h1>
+  <p class="lead">ده السؤال اللي بيتخانق عليه في كل عطل. الإجابة مش كلمة واحدة، ولهذا السبب بتتكتب في العقد واحدة واحدة.</p>
+  <div class="hr"></div>
+  <div class="panels">
+    <div>
+      <h3>على العقد</h3>
+      <ul>
+        <li>الزيت والشحم</li>
+        <li>جوانات الأبواب والبلاكات الصغيرة</li>
+        <li>لمبات الكابينة والإنارة الداخلية</li>
+        <li>الفيوزات والريليهات الصغيرة</li>
+        <li>ضبط الفرامل وتنظيف البير</li>
+      </ul>
+    </div>
+    <div class="dark">
+      <h3>عليك</h3>
+      <ul>
+        <li>الموتور والجيربوكس</li>
+        <li>لوحة التحكم</li>
+        <li>الباب الكامل أو الكابينة</li>
+        <li>الحبال أو الكابلات بالكامل</li>
+        <li>أي قطعة بتتغير بسبب حادثة أو ميّة</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<figure class="photo"><img src="assets/img/tools.jpg" alt="شنطة عدد ومفاتيح على طربيزة شغل"><figcaption>العدة اللي بتيجي كل زيارة، مش اللي بتيجي بعد العطل.</figcaption></figure>
+
+<section><div class="wrap">
+  <span class="kick">القطعة الكبيرة</span>
+  <h2>لو القطعة غالية، بنقول السعر قبل ما تتطلب.</h2>
+  <div class="rows">
+    <div class="r"><b>السعر من غير زيادة</b><span>القطعة بتتجاب بسعرها، والفاتورة بتتوصلك بيها. مفيش «سعر تركيب» فوق سعر القطعة.</span></div>
+    <div class="r"><b>قبل الطلب</b><span>بنكتب لك نوع القطعة، ومدة وصولها، والسعر. لو مش عايز، المصعد بيفضل زي ما هو ومفيش فلوس عليك.</span></div>
+    <div class="r"><b>لو القطعة أمان</b><span>لو القطعة اللي بايظة في مسار الأمان، المصعد بيقف لحد ما تتغير. بنقول ده في العرض، مش بعد ما ناخد العربية.</span></div>
+    <div class="r"><b>القطعة اللي جبتها بنفسك</b><span>بنركبها لو هي مطابقة، بس مسؤولية الضمان بتبقى عليك. ده مكتوب في العقد، مش كلام في التليفون.</span></div>
+  </div>
+</div></section>
+
+<section class="tight" style="background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="wrap">
+  <span class="kick">اللي مش بنعمله</span>
+  <h2>ثلاث حاجات بنقولها قبل ما تتعاقد.</h2>
+  <div class="notes">
+    <div><h4>مش بنبيع قطعة من غير تركيب</h4><p>القطعة بتيجي معاها الزيارة والتركيب. مش بنسلّم علبة ونمشي.</p></div>
+    <div><h4>مش بنقول «القطعة علينا» على كل حاجة</h4><p>لو قلنا كده، كان السعر هيبقى حاجة تانية خالص. اللي علينا مكتوب في القايمة اللي فوق.</p></div>
+    <div><h4>مش بنصلّح لوحة تحكم بمكونات مش متطابقة</h4><p>اللوحة بتتغير أو بتتصلّح بقطع من نوعها. أي ترقيع بيتحسب على الشركة اللي عملته، مش علينا.</p></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <div><h3>عندك مصعد بايظ وعايز تعرف القطعة على مين؟</h3><p>ابعت لنا نوع المصعد واللي بيحصل، وبنقول لك القطعة داخلة في إيه.</p></div>
+  <span data-wa-slot></span>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div>
+      <div class="brand" style="margin-bottom:12px"><span class="mark">ع</span><span><b>مصاعد عبد العال</b><i>صيانة مصاعد بعقد شهري</i></span></div>
+      <p>صيانة مصاعد بعقد شهري للعمارات والمكاتب والمحلات. الزيارة والبلاغ والقطعة مكتوبين في العقد قبل ما تدفع.</p>
+      <p style="margin-top:10px">واتساب وتليفون: <span data-call-slot></span></p>
+    </div>
+    <div>
+      <h4>الصفحات</h4>
+      <div class="nav2"><a href="index.html">الرئيسية</a><a href="contract.html">العقد</a><a href="parts.html">قطع الغيار</a><a href="terms.html">الالتزام والبلاغات</a><a href="visit.html">الزيارة</a></div>
+    </div>
+    <div>
+      <h4>المخزن</h4>
+      <p><span>٢٣ شارع شمبليون</span><br><span>الأزبكية</span><br>جنب محطة مترو العتبة، على ناصية شمبليون<br>من ٩ الصبح لـ ٦ بالليل، السبت للخميس</p>
+    </div>
+  </div>
+  <div class="end"><span>© <b>مصاعد عبد العال</b>. كل الحقوق محفوظة.</span><span>أسعار الشهر والبلاغ معلنة، والقطعة على مين مكتوب.</span></div>
+</div></footer>
+<script>
+var bg=document.getElementById('bg'),nv=document.getElementById('nav');
+if(bg){bg.addEventListener('click',function(){nv.classList.toggle('open')})};
+</script>
+</body>
+</html>

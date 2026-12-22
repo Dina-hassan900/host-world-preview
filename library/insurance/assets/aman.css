@@ -1,0 +1,170 @@
+/* مكتب أمان للتأمين — calm green / cream / copper */
+:root{
+  --cream:#f6f2e9;
+  --cream2:#efe9db;
+  --green:#173f34;
+  --green2:#215444;
+  --copper:#a8623c;
+  --ink:#1f2a26;
+  --grey:#5f6b64;
+  --line:#d9d2c1;
+  --wrap:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--cream);color:var(--ink);
+  font-family:"Alexandria","Segoe UI",system-ui,sans-serif;
+  font-size:16.5px;line-height:1.85;
+}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{font-family:"Markazi Text","Alexandria",serif;font-weight:600;line-height:1.35;margin:0}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 22px}
+.eyebrow{font-size:12px;letter-spacing:.2em;color:var(--copper);font-weight:600;margin:0 0 14px;text-transform:uppercase}
+.muted{color:var(--grey)}
+.rule{height:1px;background:var(--line);border:0;margin:0}
+
+/* header */
+.top{background:var(--cream);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:40}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:78px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand .mark{width:42px;height:42px;border:1px solid var(--green);border-radius:50%;display:grid;place-items:center;font-family:"Markazi Text",serif;font-size:20px;color:var(--green)}
+.brand b{display:block;font-family:"Markazi Text",serif;font-size:21px;font-weight:600;color:var(--green)}
+.brand small{display:block;font-size:11px;letter-spacing:.1em;color:var(--grey);margin-top:-3px}
+.nav{display:flex;gap:4px}
+.nav a{font-size:14px;padding:9px 12px;color:var(--grey);border-bottom:2px solid transparent}
+.nav a:hover{color:var(--green)}
+.nav a[aria-current="page"]{color:var(--green);border-bottom-color:var(--copper)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 22px;border-radius:999px;border:1px solid var(--green);background:var(--green);color:#fff;font-size:14.5px;font-weight:600;transition:.15s}
+.btn:hover{background:var(--green2)}
+.btn-ghost{background:transparent;color:var(--green)}
+.btn-ghost:hover{background:rgba(23,63,52,.06)}
+.burger{display:none;width:42px;height:40px;border:1px solid var(--line);background:transparent;border-radius:10px;font-size:17px;color:var(--green)}
+
+/* hero */
+.hero{padding:56px 0 48px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+h1{font-size:clamp(32px,4.6vw,50px);color:var(--green)}
+h1 i{font-style:normal;color:var(--copper)}
+.lede{font-size:17px;color:var(--grey);margin:18px 0 26px;max-width:46ch}
+.hero-fig{position:relative}
+.hero-fig img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:6px}
+.hero-fig .cap{position:absolute;inset-inline-end:-14px;bottom:22px;background:var(--cream);border:1px solid var(--line);border-radius:6px;padding:12px 16px;font-size:12.5px;max-width:74%;box-shadow:0 18px 40px -30px rgba(0,0,0,.5)}
+.hero-fig .cap b{color:var(--green)}
+
+/* trust strip */
+.trust{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:44px}
+.trust div{padding:20px 22px;border-inline-start:1px solid var(--line)}
+.trust div:first-child{border:0}
+.trust b{display:block;font-family:"Markazi Text",serif;font-size:22px;color:var(--green)}
+.trust span{font-size:12.5px;color:var(--grey)}
+
+/* sections */
+section{padding:60px 0}
+section.tight{padding-top:0}
+.sec-head{margin-bottom:32px;max-width:60ch}
+.sec-head h2{font-size:clamp(24px,3.2vw,33px);color:var(--green)}
+.sec-head p{margin:10px 0 0;color:var(--grey);font-size:15px}
+
+/* cover cards */
+.cover{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.cc{background:#fff;border:1px solid var(--line);border-radius:10px;padding:24px 22px;transition:.15s}
+.cc:hover{border-color:var(--green);transform:translateY(-2px)}
+.cc h3{font-size:19px;color:var(--green);margin-bottom:8px}
+.cc p{margin:0;font-size:14px;color:var(--grey)}
+.cc .from{display:block;margin-top:14px;font-size:13px;color:var(--copper);font-weight:600}
+
+/* list */
+.list{border-top:1px solid var(--line)}
+.item{display:grid;grid-template-columns:1fr 200px;gap:24px;padding:24px 0;border-bottom:1px solid var(--line);align-items:start}
+.item h3{font-size:19px;color:var(--green);margin-bottom:6px}
+.item p{margin:0;font-size:14.5px;color:var(--grey);max-width:62ch}
+.item .price{text-align:start;font-size:14px;color:var(--ink)}
+.item .price b{display:block;font-family:"Markazi Text",serif;font-size:20px;color:var(--green)}
+.item .price span{font-size:12px;color:var(--grey)}
+
+/* steps */
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.step{padding-top:18px;border-top:2px solid var(--green)}
+.step::before{counter-increment:s;content:counter(s);display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--green);color:#fff;font-size:14px;margin-bottom:12px}
+.step h3{font-size:16.5px;color:var(--green);margin-bottom:6px}
+.step p{margin:0;font-size:13.5px;color:var(--grey)}
+
+/* table */
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:#fff}
+table{width:100%;border-collapse:collapse;min-width:540px;font-size:14.5px}
+th{background:var(--cream2);color:var(--green);text-align:start;padding:13px 16px;font-size:13px;font-weight:600;border-bottom:1px solid var(--line)}
+td{padding:13px 16px;border-bottom:1px solid var(--line);text-align:start}
+tbody tr:last-child td{border-bottom:0}
+td b{color:var(--green)}
+
+/* band */
+.band{background:var(--green);color:#eef3ee;border-radius:12px;padding:32px 34px;display:grid;grid-template-columns:1fr auto;gap:26px;align-items:center}
+.band h2{font-size:clamp(21px,2.8vw,28px);color:#fff;margin-bottom:8px}
+.band p{margin:0;font-size:14.5px;color:#c9d8cd;max-width:58ch}
+.band .btn{background:var(--copper);border-color:var(--copper)}
+.band .btn:hover{background:#8f5232;border-color:#8f5232}
+
+/* faq */
+.faq details{border-bottom:1px solid var(--line);padding:4px 0}
+.faq details:first-of-type{border-top:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;padding:17px 0;font-weight:600;display:flex;justify-content:space-between;gap:14px;font-size:15.5px;color:var(--green)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--copper);font-size:19px;line-height:1}
+.faq details[open] summary::after{content:"−"}
+.faq p{margin:0 0 18px;color:var(--grey);font-size:14.5px;max-width:70ch}
+
+/* form */
+.form-card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:26px}
+.field{margin-bottom:15px}
+.field label{display:block;font-size:13px;margin-bottom:6px;color:var(--ink)}
+.field input,.field select,.field textarea{width:100%;background:var(--cream);border:1px solid var(--line);border-radius:8px;padding:12px 13px;font-family:inherit;font-size:15px;color:var(--ink)}
+.field input:focus,.field textarea:focus,.field select:focus{outline:none;border-color:var(--green);background:#fff}
+.notice{background:#fdf6e6;border:1px solid #e3cf9a;border-radius:8px;padding:13px 15px;font-size:13.5px;color:#6b5520;margin-bottom:20px}
+.note-small{font-size:12.5px;color:var(--grey);margin-top:10px}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:start}
+.dl{margin:0;border-top:1px solid var(--line)}
+.dl div{display:grid;grid-template-columns:132px 1fr;gap:16px;padding:15px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.dl dt{font-size:12.5px;color:var(--grey);padding-top:3px}
+.dl dd{margin:0}
+
+/* footer */
+footer{border-top:1px solid var(--line);padding:44px 0 26px;background:var(--cream2)}
+.f-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:30px}
+.f-grid h4{font-size:13px;letter-spacing:.1em;color:var(--green);margin-bottom:12px}
+.f-grid a,.f-grid p{display:block;font-size:13.5px;color:var(--grey);margin:0 0 8px}
+.f-grid a:hover{color:var(--copper)}
+.f-bottom{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:30px;padding-top:16px;font-size:12px;color:var(--grey)}
+
+@media (max-width:920px){
+  .hero-grid,.contact-grid{grid-template-columns:1fr}
+  .cover,.steps{grid-template-columns:1fr 1fr}
+  .trust{grid-template-columns:1fr}
+  .trust div{border-inline-start:0;border-top:1px solid var(--line)}
+  .trust div:first-child{border-top:0}
+  .band{grid-template-columns:1fr}
+  .f-grid{grid-template-columns:1fr 1fr}
+  .item{grid-template-columns:1fr}
+  .item .price{text-align:start}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .nav{position:fixed;inset:78px 0 auto;flex-direction:column;background:var(--cream);border-bottom:1px solid var(--line);padding:8px 18px 16px;display:none}
+  .nav.open{display:flex}
+  .nav a{padding:12px 2px;border-bottom:1px solid var(--line)}
+  .burger{display:block}
+  .top .btn{display:none}
+  section{padding:44px 0}
+  .hero{padding:34px 0}
+  .cover,.steps,.f-grid{grid-template-columns:1fr}
+  .hero-fig .cap{inset-inline-end:8px;bottom:10px}
+  .tw table{min-width:0}
+  th,td{padding:10px 11px;font-size:13px}
+  .dl div{grid-template-columns:1fr;gap:2px}
+}
+
+.telrow{margin-top:14px;padding-top:10px;border-top:1px solid rgba(140,140,140,.35);font-size:15px;letter-spacing:.4px}
+.telrow a.tel{color:inherit;text-decoration:none}

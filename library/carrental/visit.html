@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>زيارتنا والعنوان | الرحالة لتأجير السيارات</title>
+<meta name="description" content="الرحالة لتأجير السيارات | تأجير يومي وأسبوعي، المهندسين. تأجير يومي وأسبوعي بأسعار معلنة ووديعة واضحة.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0d1b2a; --navy2:#132840; --sand:#f3ece0; --paper:#fbf8f2;
+  --amber:#c9761b; --amber-l:#e9a24a; --ink:#1b2430; --muted:#5d6673;
+  --line:#dcd2c2; --line-d:#2b3d52;
+  --f:"Cairo","Tajawal",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Tajawal","Cairo",system-ui,sans-serif;font-size:17px;line-height:1.75}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:min(1120px,92vw);margin:0 auto}
+h1,h2,h3,h4{font-family:"Cairo",system-ui,sans-serif;line-height:1.28;margin:0}
+h1{font-size:clamp(30px,5.2vw,56px);font-weight:900;letter-spacing:-.5px}
+h2{font-size:clamp(23px,3.4vw,36px);font-weight:800}
+h3{font-size:19px;font-weight:700}
+p{margin:0 0 1em}
+.k{display:inline-block;font-size:12.5px;letter-spacing:.14em;font-weight:700;color:var(--amber);text-transform:uppercase;font-family:"Cairo",sans-serif}
+.lead{font-size:clamp(16px,1.9vw,19px);color:var(--muted);max-width:52ch}
+.pr{font-family:"Cairo",sans-serif;font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pre{font-family:"Cairo",sans-serif;font-weight:600;font-size:.82em;color:var(--muted)}
+.navy .pre,.hero .pre,footer .pre{color:#9db0c4}
+.unit{font-size:12.5px;color:var(--muted);font-weight:600;white-space:nowrap}
+.hero .ticket .cell .unit{display:block;margin-top:2px}
+
+/* ---------- top bar ---------- */
+.top{position:sticky;top:0;z-index:40;background:rgba(13,27,42,.97);border-bottom:1px solid var(--line-d);backdrop-filter:blur(6px)}
+.top .wrap{display:flex;align-items:center;gap:18px;min-height:64px;flex-wrap:wrap}
+.brand{display:flex;flex-direction:column;text-decoration:none;color:#fff;padding:8px 0}
+.brand b{font-family:"Cairo",sans-serif;font-size:18px;font-weight:900;line-height:1.2;max-width:60vw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.brand i{font-style:normal;font-size:10.5px;letter-spacing:.22em;color:var(--amber-l);max-width:60vw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+nav{margin-inline-start:auto;display:flex;gap:4px;flex-wrap:wrap}
+nav a{color:#cfd8e2;text-decoration:none;font-size:14.5px;font-weight:600;padding:8px 10px;border-radius:6px}
+nav a:hover,nav a[aria-current]{color:#fff;background:#1d334b}
+.call{margin-inline-start:8px;background:var(--amber);color:#1a1206;text-decoration:none;font-weight:800;font-size:14px;padding:10px 14px;border-radius:6px;font-family:"Cairo",sans-serif}
+.burger{display:none;margin-inline-start:auto;background:none;border:1px solid var(--line-d);color:#fff;border-radius:6px;padding:8px 12px;font-size:18px;line-height:1}
+@media(max-width:860px){
+  .top .wrap{min-height:56px;gap:10px}
+  .burger{display:block}
+  nav{display:none;order:5;width:100%;margin:0 0 10px;flex-direction:column;gap:2px}
+  nav.open{display:flex}
+  nav a{padding:10px 12px}
+  .call{margin:0;font-size:13px;padding:8px 12px}
+}
+/* ---------- hero ---------- */
+.hero{position:relative;background:var(--navy);color:#fff;overflow:hidden}
+.hero .ph{position:absolute;inset:0}
+.hero .ph img{width:100%;height:100%;object-fit:cover;opacity:.62;filter:grayscale(.1)}
+.hero .ph:after{content:"";position:absolute;inset:0;background:linear-gradient(270deg,rgba(13,27,42,.95) 0%,rgba(13,27,42,.78) 40%,rgba(13,27,42,.12) 100%)}
+.hero .wrap{position:relative;padding:clamp(44px,7vw,86px) 0 clamp(132px,15vw,168px)}
+.hero h1{max-width:20ch;margin:10px 0 14px}
+.hero p{color:#d7dfe8;max-width:44ch;font-size:clamp(15px,1.8vw,18px)}
+.hero .k{color:var(--amber-l)}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.btn{display:inline-block;text-decoration:none;font-family:"Cairo",sans-serif;font-weight:800;font-size:15px;padding:13px 20px;border-radius:6px;background:var(--amber);color:#1a1206}
+.btn.ghost{background:transparent;color:#fff;border:1px solid #46607d}
+/* rate ticket */
+.ticket{position:relative;background:var(--sand);border-radius:10px;box-shadow:0 18px 40px rgba(6,14,24,.28);padding:22px 24px;color:var(--ink)}
+.hero .ticket{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);width:min(1120px,92vw);display:grid;grid-template-columns:repeat(4,1fr);gap:0;padding:0}
+.hero .ticket .cell{padding:16px 18px;border-inline-start:1px dashed var(--line)}
+.hero .ticket .cell:first-child{border:0}
+.hero .ticket .cell span{display:block;font-size:11.5px;letter-spacing:.06em;color:var(--muted);font-weight:700;margin-bottom:4px}
+.hero .ticket .cell b{font-family:"Cairo",sans-serif;font-size:19px;font-weight:900}
+@media(max-width:760px){
+  .hero .ticket{position:static;left:auto;transform:none;width:100%;margin-top:26px;grid-template-columns:1fr 1fr;border:1px solid var(--line)}
+  .hero .wrap{padding-bottom:clamp(28px,7vw,48px)}
+  .hero .ticket .cell:nth-child(odd){border-inline-start:0}
+  .hero .ticket .cell:nth-child(n+3){border-top:1px dashed var(--line)}
+}
+/* ---------- sections ---------- */
+section{padding:clamp(44px,6.4vw,80px) 0}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:30px}
+.sec-head p{margin:8px 0 0}
+.sand{background:var(--sand)}
+.navy{background:var(--navy);color:#fff}
+.navy h2,.navy h3{color:#fff}
+.navy p{color:#cfd8e2}
+.navy .k{color:var(--amber-l)}
+.navy .lead{color:#b9c6d4}
+/* segment tickets */
+.segs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media(max-width:820px){.segs{grid-template-columns:1fr}}
+.seg{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.seg .im{aspect-ratio:16/10;overflow:hidden;background:#d9d0c0}
+.seg .im img{width:100%;height:100%;object-fit:cover}
+.seg .bd{padding:18px 18px 20px}
+.seg h3{margin-bottom:4px}
+.seg .specs{list-style:none;margin:12px 0 0;padding:0;font-size:14.5px;color:var(--muted)}
+.seg .specs li{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-top:1px dotted var(--line)}
+.seg .specs b{color:var(--ink);font-family:"Cairo",sans-serif}
+.seg .rate{margin-top:14px;padding-top:12px;border-top:2px solid var(--ink);display:flex;align-items:baseline;gap:6px}
+.seg .rate .pr{font-size:26px}
+/* dotted leader rows */
+.rows{list-style:none;margin:0;padding:0;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.rows li{display:flex;align-items:baseline;gap:10px;padding:14px 18px;border-bottom:1px solid var(--line)}
+.rows li:last-child{border:0}
+.rows .lb{font-weight:700;font-size:15.5px}
+.rows .dots{flex:1;border-bottom:1px dotted #c3b8a6;transform:translateY(-4px)}
+.rows .vl{font-family:"Cairo",sans-serif;font-weight:800;font-size:16px;white-space:nowrap}
+.navy .rows{background:#132840;border-color:var(--line-d)}
+.navy .rows li{border-color:var(--line-d)}
+.navy .rows .lb{color:#fff}
+.navy .rows .dots{border-color:#3a5069}
+.navy .rows .vl{color:var(--amber-l)}
+/* two col */
+.two{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(22px,4vw,52px);align-items:start}
+@media(max-width:880px){.two{grid-template-columns:1fr}}
+/* checks */
+ul.checks{list-style:none;margin:0;padding:0}
+ul.checks li{position:relative;padding:0 30px 0 0;margin:0 0 12px;font-size:15.5px}
+ul.checks li:before{content:"";position:absolute;inset-inline-start:0;top:.62em;width:14px;height:2px;background:var(--amber)}
+.navy ul.checks li:before{background:var(--amber-l)}
+.navy ul.checks li{color:#dfe7ef}
+/* note box */
+.note{background:#fff;border:1px solid var(--line);border-inline-start:4px solid var(--amber);border-radius:8px;padding:18px 20px}
+.note h3{margin-bottom:6px;font-size:16.5px}
+.note p:last-child{margin:0}
+.navy .note{background:#132840;border-color:var(--line-d);border-inline-start-color:var(--amber-l)}
+/* table */
+.tbl{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;font-size:15px}
+.tbl th,.tbl td{padding:13px 14px;text-align:right;border-bottom:1px solid var(--line)}
+.tbl th{background:var(--sand);font-family:"Cairo",sans-serif;font-size:13.5px;font-weight:800;color:#3c4653}
+.tbl tr:last-child td{border-bottom:0}
+.tbl td.p{font-family:"Cairo",sans-serif;font-weight:800;white-space:nowrap}
+.tbl-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+@media(max-width:640px){.tbl{font-size:14px}.tbl th,.tbl td{padding:11px 10px}}
+/* big price panel */
+.panel{background:#fff;border:1px solid var(--line);border-radius:10px;padding:clamp(20px,3vw,30px)}
+.panel .big{display:flex;align-items:baseline;gap:8px;margin:0 0 4px}
+.panel .big .pr{font-size:clamp(34px,5vw,46px)}
+.panel .big span{font-size:13px;color:var(--muted);font-weight:700}
+/* steps as ruled blocks */
+.rule-list{counter-reset:s;list-style:none;margin:0;padding:0}
+.rule-list li{padding:0 0 20px 0;margin:0 0 20px;border-bottom:1px solid var(--line)}
+.rule-list li:last-child{border:0;margin:0;padding:0}
+.rule-list h3{margin-bottom:4px}
+.navy .rule-list li{border-color:var(--line-d)}
+/* contact */
+.contact{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+@media(max-width:700px){.contact{grid-template-columns:1fr}}
+.cbox{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 20px}
+.cbox h3{font-size:15.5px;margin-bottom:4px}
+.cbox p{margin:0;font-size:15.5px}
+.cbox a{color:var(--amber);font-weight:700;text-decoration:none;font-family:"Cairo",sans-serif}
+/* photo band */
+.band{display:grid;grid-template-columns:1fr 1fr;min-height:340px}
+.band .im{overflow:hidden}
+.band .im img{width:100%;height:100%;object-fit:cover}
+.band .tx{background:var(--navy);color:#fff;padding:clamp(26px,4vw,54px);display:flex;flex-direction:column;justify-content:center}
+.band .tx h2{max-width:20ch}
+.band .tx p{color:#c2cfdc;max-width:38ch}
+@media(max-width:820px){.band{grid-template-columns:1fr}.band .im{aspect-ratio:16/10}}
+/* cta strip */
+.cta{background:var(--amber);color:#1a1206}
+.cta .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:26px 0}
+.cta h2{font-size:clamp(19px,2.6vw,26px);max-width:26ch}
+.cta a{background:#1a1206;color:#fff;text-decoration:none;font-family:"Cairo",sans-serif;font-weight:800;padding:13px 22px;border-radius:6px;font-size:15px}
+
+/* rate cards (fleet) */
+.rates{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media(max-width:880px){.rates{grid-template-columns:1fr}}
+.rate-card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:20px 20px 8px}
+.rate-card h3{font-size:21px}
+.rate-card .sub{margin:2px 0 10px;font-size:14px;color:var(--muted)}
+.rate-card .rows{border:0;border-radius:0}
+.rate-card .rows li{padding:11px 0;font-size:14.5px}
+.rate-card .rows .day .vl{color:var(--ink);font-size:19px}
+.rate-card .rows .dep{background:#f6f1e6;margin:6px -20px 0;padding:12px 20px;border-radius:0 0 10px 10px;border-top:1px dashed var(--line)}
+.rate-card .rows .dep .lb{font-size:13.5px;color:var(--muted)}
+.rate-card .rows .dep .vl{font-size:16px;color:var(--ink)}
+/* deposit block (terms) */
+.deps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:26px}
+@media(max-width:760px){.deps{grid-template-columns:1fr}}
+.dep-card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 18px 14px}
+.dep-card .badge{display:inline-block;background:#e7f0e6;color:#2f6b39;font-size:11.5px;font-weight:800;padding:3px 9px;border-radius:20px;font-family:"Cairo",sans-serif;margin-bottom:8px}
+.dep-card h3{font-size:16px;color:var(--muted);font-weight:700}
+.dep-card .amt{margin:4px 0 6px}
+.dep-card .amt .pr{font-size:27px}
+.dep-card p{margin:0;font-size:13.5px;color:var(--muted)}
+.flow{list-style:none;counter-reset:f;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+@media(max-width:880px){.flow{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.flow{grid-template-columns:1fr}}
+.flow li{background:#fff;border:1px solid var(--line);border-top:3px solid var(--amber);border-radius:8px;padding:14px 16px}
+.flow .st{display:block;font-size:11.5px;font-weight:800;color:var(--amber);font-family:"Cairo",sans-serif;letter-spacing:.04em;margin-bottom:4px}
+.flow b{display:block;font-family:"Cairo",sans-serif;font-size:15.5px;line-height:1.4}
+.flow i{display:block;font-style:normal;font-size:13px;color:var(--muted);margin-top:3px}
+/* ordered steps get a rule marker */
+.rule-list h3:before{content:"";display:inline-block;width:16px;height:2px;background:var(--amber);vertical-align:middle;margin-inline-end:10px}
+.navy .rule-list h3:before{background:var(--amber-l)}
+/* footer */
+footer{background:#0a1521;color:#93a3b4;padding:44px 0 26px;font-size:14.5px}
+footer h4{color:#fff;font-size:15px;margin-bottom:10px;font-family:"Cairo",sans-serif}
+footer a{color:#c7d3df;text-decoration:none}
+footer a:hover{color:#fff}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px}
+@media(max-width:760px){.fgrid{grid-template-columns:1fr;gap:22px}}
+.fbot{margin-top:30px;padding-top:16px;border-top:1px solid #1b2b3c;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:12.5px;color:#6f8093}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><b>الرحالة لتأجير السيارات</b><i>AL RAHHALA CAR RENTAL</i></a>
+    <button class="burger" aria-label="القائمة" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
+    <nav>
+      <a href="index.html">الرئيسية</a>
+      <a href="fleet.html">العربيات</a>
+      <a href="terms.html">الوديعة والكيلومترات</a>
+      <a href="handover.html">الاستلام</a>
+      <a href="visit.html" aria-current="page">زيارتنا</a>
+    </nav>
+    <span data-call-slot></span>
+  </div>
+</header>
+
+<section style="padding-top:clamp(32px,4.6vw,54px)">
+  <div class="wrap">
+    <span class="k">زيارتنا</span>
+    <h1 style="font-size:clamp(27px,4.2vw,44px);margin:12px 0 14px;max-width:22ch">مكان الاستلام في المهندسين، والدورية كلها هنا</h1>
+    <p class="lead">الاستلام والتسليم في نفس المكان. الحجز بالتليفون أو الواتساب، والتأكيد بيوصلك مكتوب فيه الفئة والسعر والوديعة والميعاد.</p>
+  </div>
+</section>
+
+<section class="sand" style="padding-top:clamp(28px,4vw,44px)">
+  <div class="wrap">
+    <div class="contact">
+      <div class="cbox"><h3>العنوان</h3><p><span>٧ شارع الثلاثيني</span>، <span>المهندسين</span>، <span>الجيزة</span><br>أمام محطة مترو البحوث، على ناصية شارع شهاب</p></div>
+      <div class="cbox"><h3>المواعيد</h3><p>السبت – الخميس: ٩ صباحًا – ٩ مساءً<br>الجمعة: ٢ ظهرًا – ٩ مساءً</p></div>
+      <div class="cbox"><h3>تليفون وواتساب</h3><p><span data-call-slot></span><br><span data-call-slot></span> · <span data-wa-slot></span></p></div>
+      <div class="cbox"><h3>الموقع على الخريطة</h3><p><a href="https://maps.google.com/?q=El+Mohandessin+Giza+Egypt">افتح الاتجاهات</a><br>الدخول من الشارع الجانبي</p></div>
+    </div>
+    <p style="font-size:13.5px;color:var(--muted);margin:14px 0 0">الحجز بالتليفون أو الواتساب. مفيش نماذج بيانات على الموقع، ومفيش دفع أونلاين، الوديعة بتتدفع في المكتب وقت الاستلام.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="two">
+      <div>
+        <span class="k">قبل ما تيجي</span>
+        <h2 style="margin:10px 0 14px">خمس حاجات بتوفّر عليك رجعة</h2>
+        <ul class="checks">
+          <li>اتصل قبلها بيوم في الصيف والأعياد، الأسطول بيخلص بسرعة في المواسم.</li>
+          <li>هات رخصتك وبطاقتك معاك، مش صور على التليفون.</li>
+          <li>قول لنا لو المشوار بره القاهرة والجيزة، عشان نحسب الكيلومتر من الأول.</li>
+          <li>لو محتاج سواق، اطلبه قبلها بيوم عشان يتظبط.</li>
+          <li>جهّز الوديعة كاش أو على الفيزا، مفيش ماكينة إنستاباي في المكتب.</li>
+        </ul>
+      </div>
+      <div>
+        <div class="note">
+          <h3>الوصول</h3>
+          <p><span>أمام محطة مترو البحوث، على ناصية شارع شهاب</span>. على بعد دقيقتين مشي من المحطة.</p>
+          <p style="margin-top:10px">الدخول بالعربية من الشارع الجانبي، والركنة قدام المكتب. لو جاي من الدائري، كمّل على طول لحد ما تلاقي اللافتة على يمينك.</p>
+        </div>
+        <div class="note" style="margin-top:14px">
+          <h3>لو مشوارك طويل</h3>
+          <p>المشاوير بره المحافظة بتتحسب بالكيلومتر، وممكن نجهّزلك عربية بكاوتش متفحص ومياه وردياتير قبلها لو قلت لنا بدري. كلّمنا واتساب وقوللنا الوجهة وعدد الأيام.</p>
+          <p style="margin-top:10px"><span data-wa-slot></span></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="band">
+  <div class="im"><img src="assets/img/handle.jpg" alt="يد على مقبض باب العربية" loading="lazy"></div>
+  <div class="tx">
+    <span class="k">آخر حاجة</span>
+    <h2>لو مش عارف تختار فئة، قوللنا المشوار</h2>
+    <p>مشوار جوه الجيزة غير مشوار للساحل غير نقلة عفش. قوللنا الوجهة وعدد الأيام وعدد الناس، وبنقولك الفئة الأنسب وسعرها بالورق قبل ما تحجز.</p>
+    <div class="btns"><a class="btn" href="fleet.html">الأسعار والفئات</a></div>
+  </div>
+</div>
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h4>الرحالة لتأجير السيارات</h4>
+        <p style="margin:0 0 8px">تأجير يومي وأسبوعي، المهندسين<br><span>٧ شارع الثلاثيني</span>، <span>المهندسين</span>، <span>الجيزة</span><br>أمام محطة مترو البحوث، على ناصية شارع شهاب</p>
+        <p style="margin:0"><span data-wa-slot></span> · <span data-call-slot></span></p>
+      </div>
+      <div>
+        <h4>الصفحات</h4>
+        <p style="margin:0 0 6px"><a href="index.html">الرئيسية</a></p><p style="margin:0 0 6px"><a href="fleet.html">العربيات</a></p><p style="margin:0 0 6px"><a href="terms.html">الوديعة والكيلومترات</a></p><p style="margin:0 0 6px"><a href="handover.html">الاستلام</a></p><p style="margin:0 0 6px"><a href="visit.html">زيارتنا</a></p>
+      </div>
+      <div>
+        <h4>المواعيد</h4>
+        <p style="margin:0 0 6px">السبت – الخميس: ٩ صباحًا – ٩ مساءً</p>
+        <p style="margin:0 0 6px">الجمعة: ٢ ظهرًا – ٩ مساءً</p>
+        <p style="margin:0">الاستلام والتسليم في نفس المكان</p>
+      </div>
+    </div>
+    <div class="fbot">
+      <span>© الرحالة لتأجير السيارات، كل الحقوق محفوظة</span>
+      <span>الأسعار معلنة بالجنيه المصري</span>
+    </div>
+  </div>
+</footer>
+<script>
+document.querySelectorAll('nav a').forEach(function(a){a.addEventListener('click',function(){document.querySelector('nav').classList.remove('open')})});
+</script>
+</body>
+</html>

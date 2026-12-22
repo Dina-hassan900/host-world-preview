@@ -1,0 +1,92 @@
+
+:root{--bg:#f4f4fb;--ink:#171726;--violet:#4b3bd8;--soft:#e7e5fa;--card:#fff;--line:#dcdbf0;--muted:#61618a}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Alexandria",system-ui,sans-serif;font-size:16px;line-height:1.8;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:"Alexandria",sans-serif;font-weight:700;line-height:1.4;margin:0}
+p{margin:0 0 14px}
+.wrap{width:100%;max-width:1040px;margin:0 auto;padding:0 18px}
+.pill{display:inline-block;background:var(--soft);color:var(--violet);font-size:11px;font-weight:600;padding:4px 11px;border-radius:99px;margin:0 0 12px}
+header.top{background:var(--card);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 18px;max-width:1040px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:9px}
+.brand .dot{width:26px;height:26px;border-radius:9px;background:var(--violet)}
+.brand .nm{font-size:19px;font-weight:700;line-height:1}
+.brand .tg{display:block;font-size:9px;color:var(--muted);margin-top:3px}
+.top .tel{background:var(--ink);color:#fff;padding:8px 13px;font-size:12.5px;border-radius:99px;white-space:nowrap}
+nav.nav{border-top:1px solid var(--line);background:var(--card)}
+nav.nav ul{list-style:none;margin:0;max-width:1040px;padding:7px 18px;display:flex;flex-wrap:wrap;gap:0 16px}
+nav.nav a{font-size:13px;color:var(--muted);display:block;padding:4px 0}
+nav.nav a[aria-current="page"]{color:var(--violet);font-weight:600}
+.hero{padding:26px 0 0}
+.hero h1{font-size:clamp(26px,7.2vw,40px)}
+.hero .lede{color:var(--muted);font-size:15px;margin:12px 0 16px;max-width:40ch}
+.btn{display:inline-block;background:var(--violet);color:#fff;padding:12px 20px;font-size:15px;border:0;font-family:inherit;border-radius:12px;font-weight:600}
+.btn.ghost{background:var(--card);color:var(--ink);border:1.5px solid var(--line);font-weight:500}
+.acts{display:flex;flex-wrap:wrap;gap:9px}
+.device{background:var(--ink);border-radius:26px;padding:12px;box-shadow:0 10px 30px rgba(23,23,38,.14)}
+.device .screen{background:#fff;border-radius:16px;padding:14px}
+.device .ttl{font-size:11px;color:var(--muted);letter-spacing:.08em;margin-bottom:8px}
+.device .row{display:flex;justify-content:space-between;gap:8px;font-size:13px;padding:7px 0;border-bottom:1px solid var(--line)}
+.device .row:last-child{border:0}
+.device .row span:last-child{color:var(--violet);font-weight:600}
+section{padding:30px 0}
+h2.sec{font-size:clamp(21px,5.8vw,29px)}
+.sub{color:var(--muted);font-size:14.5px;margin:8px 0 18px;max-width:52ch}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.chips li{background:var(--card);border:1px solid var(--line);border-radius:99px;padding:7px 13px;font-size:13px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;margin-bottom:12px}
+.panel h3{font-size:16px;margin-bottom:4px}
+.panel p{font-size:13.5px;color:var(--muted);margin:0}
+.rows{list-style:none;margin:0;padding:0}
+.rows li{display:grid;grid-template-columns:1fr auto;gap:8px 12px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 14px;margin-bottom:9px;align-items:center}
+.rows h3{font-size:15px}
+.rows .m{font-size:11.5px;color:var(--muted);display:block;margin-top:2px}
+.rows .money{white-space:nowrap;font-weight:700;color:var(--violet);font-size:14px}
+.rows .money .unit{display:block;font-size:10.5px;color:var(--muted);font-weight:400;text-align:left}
+.band{background:var(--violet);color:#fff;padding:26px 0;border-radius:22px;margin:0 18px}
+.band h2{color:#fff}
+.band p{color:#dcd9ff;font-size:14px}
+.band .pill{background:rgba(255,255,255,.16);color:#fff}
+.band .btn{background:#fff;color:var(--violet)}
+.band .wrap{max-width:1004px;padding:0 16px}
+.note{background:var(--card);border:1px solid var(--line);border-inline-start:4px solid var(--violet);border-radius:12px;padding:13px 15px;margin-bottom:11px;font-size:13.5px}
+.note b{display:block;font-size:14.5px;margin-bottom:2px}
+form.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+form.card label{display:block;font-size:12.5px;color:var(--muted);margin:0 0 5px}
+form.card input,form.card textarea,form.card select{width:100%;font-family:inherit;font-size:15px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--bg);margin-bottom:13px}
+form.card textarea{min-height:92px;resize:vertical}
+.demo{border:2px solid var(--violet);background:#f0eefe;border-radius:14px;padding:12px;font-size:12.8px;margin:0 0 16px}
+.out{font-size:13px;margin-top:12px;padding:11px;border:1px solid var(--ink);border-radius:12px;display:none;background:var(--bg)}
+.out.on{display:block}
+.visit{display:grid;gap:10px}
+.visit .b{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px}
+.visit .k{font-size:10.5px;letter-spacing:.1em;color:var(--muted);display:block}
+.visit .v{font-size:15px}
+.contact-line{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.contact-line a{background:var(--ink);color:#fff;padding:11px 16px;border-radius:12px;font-size:14px;font-weight:600}
+.contact-line a.wa{background:#1f7a4d}
+footer{background:var(--card);border-top:1px solid var(--line);color:var(--muted);padding:24px 0 28px;font-size:12.5px;margin-top:26px}
+footer .nm{font-size:18px;font-weight:700;color:var(--ink)}
+footer .fl{display:flex;flex-wrap:wrap;gap:8px 16px;margin:10px 0 0}
+footer .fl a{color:var(--violet)}
+footer .cr{margin-top:14px;border-top:1px solid var(--line);padding-top:12px;line-height:1.9}
+@media(min-width:740px){
+  .hero{padding:34px 0 0}
+  .hero .g{display:grid;grid-template-columns:1.05fr .95fr;gap:26px;align-items:center}
+  .rows{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+  .rows li{margin:0}
+  .visit{grid-template-columns:repeat(3,1fr);column-gap:18px}
+  section{padding:40px 0}
+}
+
+/* photos of the trade: this page carried none, which read as unfinished next to
+   the rest of the library. Four real photographs, described in the alt text. */
+.shots{padding:34px 0 10px}
+.shots h2{font-size:20px;margin:0 0 14px}
+.shots__grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.shots figure{margin:0;overflow:hidden;border-radius:14px;border:1px solid var(--line);background:var(--card,var(--white))}
+.shots img{width:100%;height:170px;object-fit:cover;display:block}
+@media (max-width:760px){.shots__grid{grid-template-columns:repeat(2,1fr);gap:8px}.shots h2{font-size:17px}.shots{padding:24px 0 6px}.shots img{height:120px}}

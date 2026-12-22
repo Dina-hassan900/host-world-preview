@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مطبخ التوصيل — تواصل | مشويات للطلب بس</title>
+<meta name="description" content="للطلب والعزومات، كلمنا في المواعيد دي.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Almarai:wght@300;400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/grill-delivery.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <div class="bar">
+      <a class="brand" href="index.html">
+        <span class="mark">م</span>
+        <span><b>مطبخ التوصيل</b><small>مشويات للطلب بس</small></span>
+      </a>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="القائمة">☰</button>
+      <nav class="main" id="nav">
+        <a href="index.html">الرئيسية</a>
+        <a href="menu.html">المنيو</a>
+        <a href="delivery.html">مواعيد التوصيل</a>
+        <a href="about.html">عننا</a>
+        <a href="contact.html" class="on">تواصل معنا</a>
+      </nav>
+    </div>
+  </div>
+</header>
+<main>
+
+<section>
+  <div class="wrap">
+    <p class="eyebrow">تواصل</p>
+    <h1>كلمنا</h1>
+    <p class="lead">للطلب والعزومات، كلمنا في المواعيد دي.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="eyebrow"></p>
+    <h2>العنوان والمواعيد</h2>
+    <p>٤٤ شارع عباس العقاد، مدينة نصر، القاهرة.</p>
+    <p>الدور الأرضي، مدخل المطبخ من الجناب.</p>
+    <p>من ١ العصر لـ ١٢ بالليل.</p>
+    
+  </div>
+</section>
+
+<section class="enq" id="order-form">
+  <div class="wrap">
+    <h2>اطلب أوردر</h2>
+    <p class="lead">اكتب اسمك ورقمك والعنوان والوقت، وإحنا نأكد الطلب والسعر.</p>
+    <form action="__ENQUIRY_URL__" method="post" data-enquiry>
+      <div>
+        <label for="f-name">الاسم</label>
+        <input id="f-name" name="name" autocomplete="name" required>
+      </div>
+      <div>
+        <label for="f-phone">الموبايل</label>
+        <input id="f-phone" name="phone" inputmode="tel" placeholder="01xxxxxxxxx" required>
+      </div>
+      <div>
+        <label for="f-when">اليوم</label>
+        <input id="f-when" name="wanted_at" type="date">
+        <span class="hint">التاريخ بالشكل ده: سنة-شهر-يوم، مثال: ⁦2026-12-20⁩</span>
+      </div>
+      <div>
+        <label for="f-msg">عايز إيه؟</label>
+        <textarea id="f-msg" name="message"></textarea>
+      </div>
+      <div class="hp" aria-hidden="true">
+        <label for="f-web">موقعك</label>
+        <input id="f-web" name="website" tabindex="-1" autocomplete="off">
+      </div>
+      <input type="hidden" name="service" value="اطلب أوردر">
+      <button type="submit" disabled>الفورم بيشتغل بعد النشر</button>
+      <p class="hint">ده مثال حي في القالب. الفورم بيبعت لصاحب الموقع بعد ما يتنشر على لينك.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <b>مطبخ التوصيل</b>
+        <p>٤٤ شارع عباس العقاد، مدينة نصر، القاهرة</p>
+        <p>من ١ العصر لـ ١٢ بالليل</p>
+      </div>
+      <div>
+        <b>الصفحات</b>
+        <p><a href="index.html">الرئيسية</a> · <a href="menu.html">المنيو</a> · <a href="delivery.html">مواعيد التوصيل</a> · <a href="about.html">عننا</a> · <a href="contact.html">تواصل معنا</a></p>
+      </div>
+      <div>
+        <b>تواصل</b>
+        <p></p>
+        <p>مدينة نصر ومصر الجديدة</p>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

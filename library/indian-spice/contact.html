@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>بهار — اطلب | بهارات بتتحمص عندنا</title>
+<meta name="description" content="اكتب اسمك ورقمك، وإحنا نكلمك نأكد الطلب والوقت.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;700&family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/indian-spice.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <div class="bar">
+      <a class="brand" href="index.html">
+        <span class="mark">ب</span>
+        <span><b>بهار</b><small>بهارات بتتحمص عندنا</small></span>
+      </a>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="القائمة">☰</button>
+      <nav class="main" id="nav">
+        <a href="index.html">الرئيسية</a>
+        <a href="menu.html">المنيو</a>
+        <a href="about.html">عننا</a>
+        <a href="branches.html">الفروع</a>
+        <a href="contact.html" class="on">اطلب</a>
+      </nav>
+    </div>
+  </div>
+</header>
+<main>
+
+<section>
+  <div class="wrap">
+    <p class="eyebrow">تواصل</p>
+    <h1>اطلب أو اسأل</h1>
+    <p class="lead">اكتب اسمك ورقمك، وإحنا نكلمك نأكد الطلب والوقت.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="eyebrow"></p>
+    <h2>بيانات المكان</h2>
+    <div class="grid two">
+      <div class="card"><h3>العنوان</h3><p>شارع الثورة، مصر الجديدة</p></div>
+      <div class="card"><h3>المواعيد</h3><p>من ١ الظهر لـ ١٢ بالليل، كل يوم</p></div>
+      <div class="card"><h3>المنطقة</h3><p>مصر الجديدة والمهندسين</p></div>
+      <div class="card"><h3>الطلب</h3><p>الطلب أونلاين أو في الفرع، والدفع كاش أو محفظة.</p></div>
+    </div>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <p class="eyebrow"></p>
+    <h2>الطلب المسبق</h2>
+    <p>الطلبات الكبيرة والمناسبات بتتطلب قبلها بيوم، وإحنا بنكلمك نأكد التفاصيل.</p>
+    
+  </div>
+</section>
+
+<section class="enq" id="order-form">
+  <div class="wrap">
+    <h2>اطلب من المنيو</h2>
+    <p class="lead">اكتب اسمك ورقمك والطلب، وإحنا نكلمك نأكد العنوان والوقت.</p>
+    <form action="__ENQUIRY_URL__" method="post" data-enquiry>
+      <div>
+        <label for="f-name">الاسم</label>
+        <input id="f-name" name="name" autocomplete="name" required>
+      </div>
+      <div>
+        <label for="f-phone">الموبايل</label>
+        <input id="f-phone" name="phone" inputmode="tel" placeholder="01xxxxxxxxx" required>
+      </div>
+      <div>
+        <label for="f-when">اليوم</label>
+        <input id="f-when" name="wanted_at" type="date">
+        <span class="hint">التاريخ بالشكل ده: سنة-شهر-يوم، مثال: ⁦2026-12-20⁩</span>
+      </div>
+      <div>
+        <label for="f-msg">عايز إيه؟</label>
+        <textarea id="f-msg" name="message"></textarea>
+      </div>
+      <div class="hp" aria-hidden="true">
+        <label for="f-web">موقعك</label>
+        <input id="f-web" name="website" tabindex="-1" autocomplete="off">
+      </div>
+      <input type="hidden" name="service" value="طلب هندي">
+      <button type="submit" disabled>الفورم بيشتغل بعد النشر</button>
+      <p class="hint">ده مثال حي في القالب. الفورم بيبعت لصاحب الموقع بعد ما يتنشر على لينك.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <b>بهار</b>
+        <p>شارع الثورة، مصر الجديدة</p>
+        <p>من ١ الظهر لـ ١٢ بالليل، كل يوم</p>
+      </div>
+      <div>
+        <b>الصفحات</b>
+        <p><a href="index.html">الرئيسية</a> · <a href="menu.html">المنيو</a> · <a href="about.html">عننا</a> · <a href="branches.html">الفروع</a> · <a href="contact.html">اطلب</a></p>
+      </div>
+      <div>
+        <b>تواصل</b>
+        <p>010 0000 0000</p>
+        <p>مصر الجديدة والمهندسين</p>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

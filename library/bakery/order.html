@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>اطلب — مخبز البيت</title>
+<meta name="description" content="اطلب للاستلام من مخبز البيت: اختار الميعاد والطلب.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<div class="nav"><div class="nav__in"><div class="nav__pill">
+  <a class="brand" href="index.html"><span>م</span>مخبز البيت</a>
+  <nav class="nav__links"><a href="menu.html">المنيو</a><a href="cakes.html">التورت والمناسبات</a><a href="about.html">عننا</a><a href="order.html" aria-current="page">اطلب</a></nav>
+  <a class="btn btn--caramel" href="order.html">اطلب للاستلام</a>
+</div></div></div>
+
+<section class="phead"><div class="wrap"><div class="crumb">الرئيسية / اطلب</div><h1>اطلب للاستلام</h1>
+<p>الطلب بيتجهز قبل ميعادك بربع ساعة، والدفع عند الاستلام.</p></div></section>
+<section style="padding-top:10px"><div class="wrap" style="max-width:720px">
+  <div class="visit"><h2 style="font-size:1.15rem;margin:0 0 .6rem">الطلبات الخاصة</h2><ul style="list-style:none;margin:0;padding:0"><li style="border-bottom:1px solid rgba(0,0,0,.09);padding:.5rem 0;font-size:.92rem;line-height:1.8">هات معاك: الفكرة أو صورة للتورت، وعدد الأفراد، وميعاد الاستلام.</li><li style="border-bottom:1px solid rgba(0,0,0,.09);padding:.5rem 0;font-size:.92rem;line-height:1.8">هات معاك: أي حساسية غذائية في العيلة، عشان نجهّز بديل.</li><li style="border-bottom:1px solid rgba(0,0,0,.09);padding:.5rem 0;font-size:.92rem;line-height:1.8">بنعمله: بنبعت التصميم والسعر النهائي قبل التنفيذ، وبنستلم المقدم في المحل.</li><li style="border-bottom:1px solid rgba(0,0,0,.09);padding:.5rem 0;font-size:.92rem;line-height:1.8">بنعمله: بنخبز على دفعات صغيرة، واللي يخلص بنقوله بصراحة.</li><li style="border-bottom:1px solid rgba(0,0,0,.09);padding:.5rem 0;font-size:.92rem;line-height:1.8">مش بنعمله: مش بنوعد بطلب في نفس اليوم لو محتاج تصميم.</li></ul></div>
+  <div style="margin-top:clamp(28px,4vw,44px)"><iframe class="map" src="https://maps.google.com/maps?q=Mesadak%20St%2C%20Dokki%2C%20Giza&z=15&output=embed" title="خريطة المخبز" loading="lazy"></iframe></div>
+</div></section>
+
+<section class="enq" id="order-form"><div class="wrap">
+  <h2>ابعت طلبك وهنرجع لك</h2>
+  <p class="enq__note">اكتب اسمك ورقمك والميعاد اللي محتاجه. الرسالة بتروح لصاحب المخبز على حسابه، ومفيش دفع على الصفحة دي.</p>
+  <form class="enq__form" action="__ENQUIRY_URL__" method="post" data-enquiry>
+    <input type="hidden" name="service" value="طلب من الصفحة">
+    <label>الاسم<input name="name" required minlength="2" maxlength="80" autocomplete="name"></label>
+    <label>الموبايل<input name="phone" required inputmode="tel" dir="ltr" placeholder="01xxxxxxxxx" autocomplete="tel"></label>
+    <label>الميعاد اللي محتاجه<input name="wanted_at" type="text" inputmode="numeric" dir="ltr" placeholder="2026-12-20" pattern="[0-9\u0660-\u0669]{4}[-/][0-9\u0660-\u0669]{1,2}[-/][0-9\u0660-\u0669]{1,2}" title="سنة-شهر-يوم"><span class="enq__hint">التاريخ بالشكل ده: سنة-شهر-يوم، مثال: ٢٠٢٦-١٢-٢٠</span></label>
+    <label>تفاصيل الطلب<textarea name="message" rows="3" maxlength="600"></textarea></label>
+    <!-- a person never fills this: a bot does -->
+    <label style="position:absolute;width:1px;height:1px;margin:-1px;padding:0;border:0;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;opacity:0" aria-hidden="true">موقعك<input name="website" tabindex="-1" autocomplete="off"></label>
+    <button class="btn btn--caramel" type="submit">ابعت الطلب</button>
+    <p class="enq__done" hidden>وصلت. صاحب المخبز هيكلمك على الرقم اللي كتبته.</p>
+    <p class="enq__err" hidden>الرسالة مابعتتش. جرّب تاني، أو كلّمنا على التليفون.</p>
+  </form>
+</div></section>
+<footer class="foot"><div class="wrap">
+  <div class="foot__in">
+    <div><div class="brand"><span>م</span>مخبز البيت</div>
+      <p style="margin-top:12px;max-width:34ch;color:var(--muted)">مخبز حي صغير: عجين بيتخمر ١٨ ساعة، وخبز بيطلع على دفعات كل ساعة من ٦ الصبح.</p></div>
+    <div><h4>الموقع</h4><ul><li><a href="menu.html">المنيو</a></li><li><a href="cakes.html">التورت</a></li><li><a href="about.html">عننا</a></li><li><a href="order.html">اطلب</a></li></ul></div>
+    <div><h4>الفرع</h4><ul><li>شارع مصدق، الدقي</li><li>يوميًا ٦ص – ٩م</li><li><span dir="ltr" class="num"><span data-call-slot></span></span></li></ul></div>
+  </div>
+  <div class="foot__bottom"><span>© 2026 مخبز البيت.</span>
+  </div>
+</div></footer>
+<script>
+/* the form posts to the platform, not to nowhere: this page is static files */
+document.querySelectorAll('form[data-enquiry]').forEach(function (f) {
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+
+    /* the hint is in Arabic, so the field takes Arabic digits and turns them into
+       the shape the platform stores: ٢٠٢٦-١٢-٢٠ and 2026-12-20 are one date */
+    var w = f.querySelector('[name=wanted_at]');
+    if (w && w.value) {
+      var latin = w.value.replace(/[\u0660-\u0669]/g, function (d) { return String(d.charCodeAt(0) - 0x0660); })
+                        .replace(/[\u06F0-\u06F9]/g, function (d) { return String(d.charCodeAt(0) - 0x06F0); })
+                        .replace(/\//g, '-').split('-');
+      if (latin.length === 3) {
+        var y = latin[0], m = ('0' + latin[1]).slice(-2), d2 = ('0' + latin[2]).slice(-2);
+        w.value = y + '-' + m + '-' + d2;
+      }
+    }
+    var body = {};
+    new FormData(f).forEach(function (v, k) { body[k] = v; });
+    var done = f.querySelector('.enq__done'), err = f.querySelector('.enq__err');
+    done.hidden = true; err.hidden = true;
+    fetch(f.getAttribute('action'), { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) })
+      .then(function (r) { if (!r.ok) throw new Error('bad'); done.hidden = false; f.reset(); })
+      .catch(function () { err.hidden = false; });
+  });
+});
+
+/* in the gallery there is no site yet, so there is no address to post to: say
+   so on load instead of letting a visitor send a message into nothing */
+document.querySelectorAll('form[data-enquiry]').forEach(function (f) {
+  if (f.getAttribute('action').indexOf('__ENQUIRY_URL__') === -1) return;
+  var b = f.querySelector('button[type=submit]');
+  if (b) { b.disabled = true; b.textContent = 'الفورم بيشتغل بعد النشر'; }
+  var n = document.createElement('p');
+  n.className = 'enq__err';
+  n.textContent = 'ده مثال حي للقالب. الفورم بيبعت لصاحب الموقع بعد ما يتنشر على لينك.';
+  f.appendChild(n);
+});
+</script>
+</body></html>

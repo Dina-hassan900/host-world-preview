@@ -1,0 +1,110 @@
+
+:root{--ivory:#f7f0e8;--card:#fffaf4;--plum:#2b1b26;--ink:#241a20;--soft:#7a6b71;--line:#e3d6c8;--gold:#b08d57;--blush:#d9a7a0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ivory);color:var(--ink);font-family:'Almarai',system-ui,sans-serif;font-size:16px;line-height:1.9}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+header.site{background:var(--plum);color:#f7f0e8;position:sticky;top:0;z-index:40}
+.bar{display:flex;align-items:center;gap:11px;padding:10px 0}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#f7f0e8}
+.mark{width:24px;height:26px;flex:none;position:relative}
+.mark::before{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);width:11px;height:9px;border:2px solid var(--gold);border-bottom:0;border-radius:6px 6px 0 0}
+.mark::after{content:"";position:absolute;bottom:0;left:0;right:0;height:15px;border:2px solid var(--gold);border-radius:2px}
+.brand b{font-family:'Readex Pro',sans-serif;font-weight:600;font-size:17px;line-height:1.3;display:block;letter-spacing:-.2px}
+.brand small{display:block;font-size:10.5px;color:#bda9ae;line-height:1.3}
+.burger{margin-inline-start:auto;background:transparent;border:1px solid #4a3340;border-radius:5px;color:#f7f0e8;padding:7px 12px;font-size:17px;line-height:1;cursor:pointer}
+nav.main{display:none;padding-bottom:10px}
+nav.main.open{display:block}
+nav.main a{display:block;padding:10px 2px;border-bottom:1px solid #3b2833;text-decoration:none;font-size:15px;color:#d3c2c6}
+nav.main a.on{color:#fff}
+@media(min-width:900px){
+ .burger{display:none}
+ nav.main{display:flex!important;gap:20px;padding:0;margin-inline-start:auto}
+ nav.main a{border:0;padding:0;font-size:14.5px}
+ nav.main a.on{box-shadow:inset 0 -3px 0 var(--gold);padding-bottom:4px}
+}
+h1{font-family:'Readex Pro',sans-serif;font-weight:600;font-size:clamp(27px,6.8vw,46px);line-height:1.35;margin:8px 0 12px;letter-spacing:-.8px}
+h2{font-family:'Readex Pro',sans-serif;font-weight:600;font-size:clamp(21px,5vw,31px);line-height:1.4;margin:0 0 10px;letter-spacing:-.4px}
+h3{font-family:'Readex Pro',sans-serif;font-weight:600;font-size:16.5px;margin:0 0 6px;line-height:1.55}
+.eyebrow{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:1.2px;color:var(--gold);border:1px solid var(--gold);border-radius:2px;padding:2px 9px;margin:0 0 10px}
+section{padding:26px 0}
+section.dark{background:var(--plum);color:#efe4dd}
+section.dark h2{color:#fff}
+section.band{background:#f1e6da}
+.lead{font-size:17px;color:#3a2c33;margin:0 0 16px;max-width:54ch}
+section.dark .lead{color:#d8c7cb}
+.sub{color:var(--soft);margin:0 0 14px;font-size:15px}
+.btnrow{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.btn{display:inline-block;text-decoration:none;font-weight:700;font-size:15.5px;padding:11px 20px;background:var(--gold);color:#fff;border:1px solid var(--gold);border-radius:2px}
+.btn.line{background:transparent;color:var(--ink);border-color:var(--ink)}
+section.dark .btn.line{color:#fff;border-color:#6b5360}
+.hero{padding:22px 0 0}
+.hero-shot{margin:18px 0 0}
+.hero-shot img{width:100%;aspect-ratio:16/10;object-fit:cover}
+@media(min-width:900px){.hero-shot img{aspect-ratio:21/9}}
+figure{margin:0}
+figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+figcaption{font-size:12.5px;color:var(--soft);margin-top:7px;line-height:1.7}
+.grid{display:grid;gap:14px}
+@media(min-width:760px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--card);border:1px solid var(--line);padding:16px 17px;position:relative}
+.card p{margin:0;font-size:15px;color:#3a2c33}
+.card .cap{font-size:12.5px;color:var(--soft);margin-top:10px;border-top:1px solid var(--line);padding-top:8px}
+.hook{position:relative;padding-top:20px}
+.hook::before{content:"";position:absolute;top:0;inset-inline-start:0;width:14px;height:14px;border:2px solid var(--gold);border-bottom:0;border-radius:8px 8px 0 0;transform:rotate(-12deg)}
+.tag{position:relative;background:var(--card);border:1px solid var(--line);padding:14px 16px 14px 16px;margin-top:12px}
+.tag::after{content:"";position:absolute;top:12px;inset-inline-end:12px;width:7px;height:7px;border:1.5px solid var(--gold);border-radius:50%}
+.tag .nm{font-weight:700;font-size:16px;display:block;padding-inline-end:22px}
+.tag .nm small{display:block;font-weight:400;font-size:13.5px;color:var(--soft);line-height:1.65}
+.tag .money{font-family:'Readex Pro',sans-serif;font-weight:600;font-size:18px;color:var(--plum);display:block;margin-top:6px}
+.tag .money em{font-style:normal;font-family:'Almarai',sans-serif;font-weight:400;font-size:12.5px;color:var(--soft);margin-inline-start:6px}
+ul.plain{margin:10px 0 0;padding:0;list-style:none;font-size:15.5px;color:#3a2c33}
+ul.plain li{padding:9px 0;border-top:1px solid var(--line);padding-inline-start:22px;position:relative}
+ul.plain li::before{content:"";position:absolute;inset-inline-start:3px;top:15px;width:7px;height:7px;border:1.5px solid var(--gold);border-radius:50%}
+ul.plain li:first-child{border-top:0}
+ul.plain b{font-weight:700}
+section.dark ul.plain li{border-top-color:#4a3340;color:#e2d3d7}
+section.dark ul.plain li::before{border-color:var(--blush)}
+table{width:100%;border-collapse:collapse;font-size:14.5px;margin:12px 0 0;background:var(--card)}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:start;vertical-align:top}
+th{font-size:12.5px;color:var(--soft);font-weight:700;border-bottom:2px solid var(--plum)}
+td b{font-family:'Readex Pro',sans-serif;font-weight:600;font-size:14.5px}
+td.num{white-space:nowrap;font-family:'Readex Pro',sans-serif;font-size:14.5px}
+@media(max-width:680px){
+ table,tbody,tr,td{display:block;width:100%}
+ thead{display:none}
+ tr{border-bottom:1px solid var(--line);padding:11px 0}
+ tr:first-child{border-top:2px solid var(--plum)}
+ td{border:0;padding:1px 0}
+ td:first-child{font-weight:700;font-size:16px}
+ td[data-l]::before{content:attr(data-l) ": ";color:var(--soft);font-size:13px}
+ td.num{white-space:normal}
+}
+.notice{background:var(--card);border:1px solid var(--line);border-inline-start:3px solid var(--gold);padding:13px 15px;font-size:15.5px;margin:0 0 14px;color:#3a2c33}
+.note{font-size:14.5px;color:var(--ink);font-weight:700;margin:14px 0 0}
+.steps{counter-reset:s;list-style:none;padding:0;margin:12px 0 0}
+.steps li{counter-increment:s;position:relative;padding-inline-start:40px;font-size:15.5px;color:#3a2c33;padding-bottom:14px}
+.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:1px;width:26px;height:26px;border:1.5px solid var(--gold);color:var(--plum);font-family:'Readex Pro',sans-serif;font-weight:600;font-size:13px;display:grid;place-items:center;border-radius:50%}
+.cta{border:1px solid var(--gold);padding:22px 20px;background:var(--card)}
+.cta h2{margin-bottom:6px}
+.cta p{color:var(--soft);margin:0 0 6px;font-size:15.5px}
+.addr{font-size:17px;margin:0 0 4px;font-weight:700}
+.landmark{font-size:15px;color:var(--soft);margin:0 0 10px}
+.hours span{display:block;font-size:15.5px}
+.bring{list-style:none;padding:0;margin:10px 0 0}
+.bring li{padding:9px 0;border-top:1px solid var(--line);font-size:15.5px}
+.bring li:first-child{border-top:0}
+.bring b{font-weight:700}
+.note-small{font-size:13px;color:var(--soft);margin:9px 0 0}
+.wa{font-family:'Readex Pro',sans-serif;font-weight:600;font-size:15.5px;color:var(--plum);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:9px 0;margin:14px 0 4px;letter-spacing:.4px}
+footer.site{background:var(--plum);color:#bda9ae;padding:26px 0 18px;font-size:13.5px}
+footer.site .cols{display:grid;gap:16px}
+@media(min-width:760px){footer.site .cols{grid-template-columns:1.5fr 1fr 1fr}}
+footer.site b{font-family:'Readex Pro',sans-serif;font-weight:600;font-size:16px;color:#fff;display:block;margin-bottom:4px}
+footer.site a{text-decoration:none;display:block;padding:2px 0;color:#bda9ae}
+footer.site span{display:block;padding:2px 0}
+footer.site .tel{border-top:1px solid #3b2833;margin-top:14px;padding-top:10px;font-size:15px;color:#fff;letter-spacing:.5px}
+footer.site .fine{border-top:1px solid #3b2833;margin-top:12px;padding-top:12px;color:#8d7a80;font-size:12.5px;line-height:1.9}
+
+.telnum{color:inherit;text-decoration:none;border-bottom:1px solid currentColor}
